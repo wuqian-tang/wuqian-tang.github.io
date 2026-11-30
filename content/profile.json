@@ -6,7 +6,7 @@
   "university": "National Tsing Hua University",
   "location": "Hsinchu, Taiwan",
   "email": "wqtang@cs.nthu.edu.tw",
-  "updated": "2026-11-25",
+  "updated": "2026-11-30",
   "site_url": "https://wqtang.com",
   "profiles": [
     {
@@ -852,7 +852,14 @@
       "instructors": "Prof. Yu-Guang Chen",
       "terms": "Fall 2026",
       "department": "Department of Electrical Engineering",
-      "website_url": "https://itp.wqtang.com/"
+      "website_url": "https://itp.wqtang.com/",
+      "session_feedback": {
+        "url": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+        "terms": [
+          "Fall 2026"
+        ],
+        "session": "Vibe Coding"
+      }
     },
     {
       "title": "Hardware Security",

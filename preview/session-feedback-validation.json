@@ -1,0 +1,172 @@
+{
+  "date": "2026-11-30",
+  "source": {
+    "original_filename": "session-questionnaire (5).pdf",
+    "private_path": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Questionnaire_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_ZH_EN.pdf",
+    "public_path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+    "pages": 3,
+    "bytes": 61387,
+    "sha256": "211c581e5fc444a7157a8a99e5fb278487c51c4682343767c4c7154001ecf9c1",
+    "full_original_bytes_preserved": true,
+    "comments_preserved": true
+  },
+  "course": {
+    "title": "Introduction to Programming",
+    "term": "Fall 2026",
+    "session": "Vibe Coding",
+    "resource_order": [
+      "Course Website",
+      "Session Feedback"
+    ],
+    "five_existing_student_evaluations_unchanged": true
+  },
+  "scope": {
+    "public_files_before": 334,
+    "public_files_after": 335,
+    "existing_files_changed": [
+      "index.html",
+      "sitemap.xml"
+    ],
+    "existing_files_unchanged": 332,
+    "manifest_before": 285,
+    "manifest_after": 286,
+    "cv_news_awards_styles_scripts_unchanged": true
+  },
+  "unit_tests": {
+    "command": "python3 -m unittest discover -s scripts -p 'test_*.py' -v",
+    "methods": 5,
+    "invalid_input_cases": 18,
+    "observed_before_implementation": "11 expected failures, one existing-behavior method passed",
+    "after_implementation": "all five methods pass",
+    "review_regression": "Empty, null, non-object or incomplete session_feedback observed failing in eight cases before the fix; all eight now raise ValueError. An absent optional field remains supported."
+  },
+  "build_and_allowlist": "passed",
+  "browser": {
+    "base": "http://127.0.0.1:8893/",
+    "layouts": [
+      {
+        "width": 320,
+        "scheme": "light",
+        "resourceOrder": [
+          "[Course Website]",
+          "[Session Feedback]"
+        ],
+        "existingFiveEvaluationsPreserved": true,
+        "matchingTypography": true,
+        "noLeadingWrappedDots": true,
+        "noOverflow": true,
+        "realPdfPopupAndHash": false,
+        "errors": []
+      },
+      {
+        "width": 320,
+        "scheme": "dark",
+        "resourceOrder": [
+          "[Course Website]",
+          "[Session Feedback]"
+        ],
+        "existingFiveEvaluationsPreserved": true,
+        "matchingTypography": true,
+        "noLeadingWrappedDots": true,
+        "noOverflow": true,
+        "realPdfPopupAndHash": false,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scheme": "light",
+        "resourceOrder": [
+          "[Course Website]",
+          "[Session Feedback]"
+        ],
+        "existingFiveEvaluationsPreserved": true,
+        "matchingTypography": true,
+        "noLeadingWrappedDots": true,
+        "noOverflow": true,
+        "realPdfPopupAndHash": false,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scheme": "dark",
+        "resourceOrder": [
+          "[Course Website]",
+          "[Session Feedback]"
+        ],
+        "existingFiveEvaluationsPreserved": true,
+        "matchingTypography": true,
+        "noLeadingWrappedDots": true,
+        "noOverflow": true,
+        "realPdfPopupAndHash": true,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scheme": "light",
+        "resourceOrder": [
+          "[Course Website]",
+          "[Session Feedback]"
+        ],
+        "existingFiveEvaluationsPreserved": true,
+        "matchingTypography": true,
+        "noLeadingWrappedDots": true,
+        "noOverflow": true,
+        "realPdfPopupAndHash": false,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scheme": "dark",
+        "resourceOrder": [
+          "[Course Website]",
+          "[Session Feedback]"
+        ],
+        "existingFiveEvaluationsPreserved": true,
+        "matchingTypography": true,
+        "noLeadingWrappedDots": true,
+        "noOverflow": true,
+        "realPdfPopupAndHash": false,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scheme": "light",
+        "resourceOrder": [
+          "[Course Website]",
+          "[Session Feedback]"
+        ],
+        "existingFiveEvaluationsPreserved": true,
+        "matchingTypography": true,
+        "noLeadingWrappedDots": true,
+        "noOverflow": true,
+        "realPdfPopupAndHash": true,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scheme": "dark",
+        "resourceOrder": [
+          "[Course Website]",
+          "[Session Feedback]"
+        ],
+        "existingFiveEvaluationsPreserved": true,
+        "matchingTypography": true,
+        "noLeadingWrappedDots": true,
+        "noOverflow": true,
+        "realPdfPopupAndHash": false,
+        "errors": []
+      }
+    ],
+    "noJavaScriptNewTab": true,
+    "noJavaScriptClick": "native forced click after visible viewport bounds check; bypass Playwright RAF stability wait with page scripts disabled"
+  },
+  "deployment": {
+    "status": "pending"
+  },
+  "review": {
+    "reviewer": "independent read-only whole-change review",
+    "finding": "An explicitly empty feedback object was silently omitted.",
+    "resolution": "Validate presence separately from truthiness and reject incomplete/non-object feedback; focused regression test passed.",
+    "remaining_material_findings": 0
+  }
+}
