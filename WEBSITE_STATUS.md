@@ -11,10 +11,10 @@
 
 - 用户确认公开 session-questionnaire (5).pdf 的完整三页，包含全部匿名回覆；不是只公开第一页摘要。已核对课程为 Introduction to Programming，11510EE231001，Fall 2026，教师 Prof. Yu-Guang Chen，Department of Electrical Engineering。问卷主题为 Special Session on Vibe Coding，74 / 110 回覆；首页只增加资源链接，不列评分、图表或额外段落。
 - Teaching 对应课程原教师／系所行的 Course Website 后增加 [Session Feedback]，沿用同一 inline-flow 分组、点分隔、窄屏换行与既有字体。新链接用 aria-label / title 标明 Vibe Coding 和 Fall 2026；PDF 新分页打开，noopener noreferrer，无下载按钮。其余五门课和五个 Student Evaluations 沿用。
-- 完整 PDF 原字节归档至私人 Teaching/2026_Fall_NTHU_Introduction_to_Programming/Questionnaire_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_ZH_EN.pdf，并在私人 README 增加 Teaching 目录。公开地址 files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf，61,387 bytes，3 页，SHA-256 211c581e5fc444a7157a8a99e5fb278487c51c4682343767c4c7154001ecf9c1。没有删页、改评语、重新导出或压缩。外层原件待两个仓库推送与线上核验完成后清理。
+- 完整 PDF 原字节归档至私人 Teaching/2026_Fall_NTHU_Introduction_to_Programming/Questionnaire_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_ZH_EN.pdf，并在私人 README 增加 Teaching 目录。公开地址 files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf，61,387 bytes，3 页，SHA-256 211c581e5fc444a7157a8a99e5fb278487c51c4682343767c4c7154001ecf9c1。没有删页、改评语、重新导出或压缩。两个仓库推送与线上核验完成后，已清理外层完全重复的来源文件，私人归档与公开副本均完整保留。
 - 渲染器新增可选 session_feedback {url, terms, session}，拒绝外部／穿越／缺失／非 PDF 路径、空专场名称和不匹配学期；复用现有课程链接样式，不改 CSS 或 JS。scripts/test_session_feedback.py 的五个测试涵盖实际渲染、新分页标签、18 个无效资料案例及既有可选行为；先观察新能力缺失时的失败，再验证通过。独立复核发现显式空对象被忽略，已区分栏位缺席与无效对象，并以回归测试核验。既有课程渲染原字节保持。
 - 资料日期与 sitemap 为 2026-11-30，页脚仍为 Updated November 2026；25 篇论文、CV、News、奖项、所有既有 PDF 与样式／脚本保持。公开目录 334 → 335，仅新 PDF、首页和 sitemap 有变化，原有 332 份其他公开文件保持原字节。公开资产 manifest 285 → 286。
-- 320／390／768／1440px 深浅色八组 Chromium 模拟检查通过，链接字体一致、无孤立行首分隔符、无横向溢出；实际 PDF 新分页、HTTP／SHA 和禁用 JS 的原生链接检查通过。验证记录见 preview/session-feedback-validation.json。计划与确认范围见 docs/superpowers/plans/2026-11-30-session-feedback.md 和对应 design。部署核验待完成后补记。
+- 320／390／768／1440px 深浅色八组 Chromium 模拟检查通过，链接字体一致、无孤立行首分隔符、无横向溢出；实际 PDF 新分页、HTTP／SHA 和禁用 JS 的原生链接检查通过。验证记录见 preview/session-feedback-validation.json。计划与确认范围见 docs/superpowers/plans/2026-11-30-session-feedback.md 和对应 design。私人归档提交 c9e1c95 与网页提交 177be14 已分别推送；Pages run 46404744203 的 build 19 秒、deploy 17 秒，均 success。正式 HTTPS 首页、sitemap 和完整三页 PDF 均 HTTP 200、逐字节等于本地，PDF MIME 为 application/pdf；390px 深色／1440px 浅色线上新分页、字体、分隔符、无溢出及禁用 JS 原生链接复测通过。以上为 Chromium 模拟，不等同于实体设备检查。
 
 ## Recent News 精简 CAD Contest 资源（2026-11-25）
 

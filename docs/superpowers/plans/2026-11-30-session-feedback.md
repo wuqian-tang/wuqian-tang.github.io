@@ -31,4 +31,4 @@
 - [x] Preserve the three-page original in private Teaching; register a byte-identical public copy and add session_feedback to the existing course. Implement minimal validation and inline rendering; run focused tests plus build audit.
 - [x] Verify 320/390/768/1440px light/dark layouts, Course Website → Session Feedback order, real PDF new-tab/HTTP/hash, no leading wrapped dots, no-JS link, and unchanged CV/News/awards/other assets. Record evidence and maintenance documentation.
 - [x] Obtain one read-only whole-change review; resolve material findings and rerun affected checks.
-- [ ] Commit/push only task files to private main and public master; verify Pages and live PDF/homepage; update records. Remove the outer duplicate only after durable copies are verified.
+- [x] Commit/push only task files to private main and public master; verify Pages and live PDF/homepage; update records. Remove the outer duplicate only after durable copies are verified.

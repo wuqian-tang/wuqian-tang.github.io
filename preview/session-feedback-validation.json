@@ -161,7 +161,80 @@
     "noJavaScriptClick": "native forced click after visible viewport bounds check; bypass Playwright RAF stability wait with page scripts disabled"
   },
   "deployment": {
-    "status": "pending"
+    "status": "success",
+    "public_commit": "177be14f44c11df5accafdbc8a1d766ad8255681",
+    "private_commit": "c9e1c9582378315412510c09fbd054fe032f6344",
+    "pages_run": 46404744203,
+    "pages_url": "https://github.com/wuqian-tang/wuqian-tang.github.io/actions/runs/46404744203",
+    "build_seconds": 19,
+    "deploy_seconds": 17,
+    "live_http": [
+      {
+        "path": "index.html",
+        "url": "https://wqtang.com/",
+        "status": 200,
+        "bytes": 179863,
+        "sha256": "8bc3fe052acd2dd64d3a2b2dfa751b7cb57cc1442360de3510afbbae0adf468e",
+        "content_type": "text/html; charset=utf-8",
+        "matches_local": true
+      },
+      {
+        "path": "sitemap.xml",
+        "url": "https://wqtang.com/sitemap.xml",
+        "status": 200,
+        "bytes": 19431,
+        "sha256": "5340b70d3ef2ff9bdaf01c559ed4053eccb52582dd55f82cc6ddd3eb3932906d",
+        "content_type": "application/xml",
+        "matches_local": true
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+        "status": 200,
+        "bytes": 61387,
+        "sha256": "211c581e5fc444a7157a8a99e5fb278487c51c4682343767c4c7154001ecf9c1",
+        "content_type": "application/pdf",
+        "matches_local": true,
+        "pages": 3
+      }
+    ],
+    "live_browser": {
+      "base": "https://wqtang.com/",
+      "layouts": [
+        {
+          "width": 390,
+          "scheme": "dark",
+          "resourceOrder": [
+            "[Course Website]",
+            "[Session Feedback]"
+          ],
+          "existingFiveEvaluationsPreserved": true,
+          "matchingTypography": true,
+          "noLeadingWrappedDots": true,
+          "noOverflow": true,
+          "realPdfPopupAndHash": true,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "scheme": "light",
+          "resourceOrder": [
+            "[Course Website]",
+            "[Session Feedback]"
+          ],
+          "existingFiveEvaluationsPreserved": true,
+          "matchingTypography": true,
+          "noLeadingWrappedDots": true,
+          "noOverflow": true,
+          "realPdfPopupAndHash": true,
+          "errors": []
+        }
+      ],
+      "noJavaScriptNewTab": true,
+      "noJavaScriptClick": "native forced click after visible viewport bounds check; bypass Playwright RAF stability wait with page scripts disabled"
+    },
+    "outer_duplicate_removed_after_committed_archive_and_live_hash_verification": true,
+    "private_repository_remains_private": true
   },
   "review": {
     "reviewer": "independent read-only whole-change review",
