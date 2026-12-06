@@ -11,7 +11,7 @@
 
 - 用户要求从网页删除 ISPD Contest。已从 Awards → More 删除 Second Place, ISPD Contest（ispd-2026）；主列表 9 项沿用，More 24 → 23 项，其余记录与倒序保持。
 - 移除公开独立图库、证书 PDF、JPEG 来源与 WebP 预览，并从公开资产清单和生效的旧网址转址表删除对应记录；首页媒体注册与 sitemap 随构建去除该奖项。content/image-previews.json 属于历史优化报告，旧维护记录也保留，均不会发布为网页内容。
-- 更新日期为 2026-12-06，页脚自动变为 Updated December 2026。CV、私人获奖原件、About 获奖统计及其他栏目数据沿用；本次只移除公开网页中的该奖项。核验仅删除该奖项与更新日期，其他 profile 栏位完全一致；公开文件 335 → 331，删除该奖项四份文件，仅首页、404 转址与 sitemap 改变，其余 328 份原字节保持。390px 深色／1440px 浅色 Chromium 预览确认 9 项 Selected、23 项 More，More／Less、排版与脚本正常。构建／公开清单及 diff 检查通过，记录见 preview/remove-ispd-validation.json。部署和线上核验待补记。
+- 更新日期为 2026-12-06，页脚自动变为 Updated December 2026。CV、私人获奖原件、About 获奖统计及其他栏目数据沿用；本次只移除公开网页中的该奖项。核验仅删除该奖项与更新日期，其他 profile 栏位完全一致；公开文件 335 → 331，删除该奖项四份文件，仅首页、404 转址与 sitemap 改变，其余 328 份原字节保持。390px 深色／1440px 浅色 Chromium 预览确认 9 项 Selected、23 项 More，More／Less、排版与脚本正常。构建／公开清单及 diff 检查通过，记录见 preview/remove-ispd-validation.json。提交 eb1f14a 已推送；Pages run 47627088540 的 build 18 秒、deploy 22 秒，均 success。正式首页、sitemap 与 404 页均 HTTP 200、逐字节等于本地；已删除的独立图库及三份证书资产均返回 HTTP 404，确认不再发布。
 
 ## Introduction to Programming 专场问卷（2026-11-30）
 

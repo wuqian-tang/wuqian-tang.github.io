@@ -20,7 +20,53 @@
   "other_profile_fields_unchanged": true,
   "private_archive_and_cv_unchanged": true,
   "build_and_allowlist": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "status": "success",
+    "commit": "eb1f14aa5e12cd9bcf10e1521ad2db6685c2f7f9",
+    "pages_run": 47627088540,
+    "build_seconds": 18,
+    "deploy_seconds": 22,
+    "live_http": [
+      {
+        "path": "index.html",
+        "status": 200,
+        "matches_local": true,
+        "sha256": "d57eef9e0d001bade3bff7a52eae08e3e4b611ad4b3fd40108a57af7e5c6b1c4"
+      },
+      {
+        "path": "sitemap.xml",
+        "status": 200,
+        "matches_local": true,
+        "sha256": "7406a95d192c52ea902c785036050b5625bf94c90e4563b834c819bb8aeaaa9d"
+      },
+      {
+        "path": "404.html",
+        "status": 200,
+        "matches_local": true,
+        "sha256": "81310c96c109c1b50d69c0c0c0299ca3d35ff240d458a56e263228b9b6abfb87"
+      },
+      {
+        "path": "assets/awards/ispd-2026/2026-ispd-contest-certificate-1-preview.jpg",
+        "status": 404,
+        "removed": true
+      },
+      {
+        "path": "assets/awards/ispd-2026/2026-ispd-contest-certificate-1-preview.webp",
+        "status": 404,
+        "removed": true
+      },
+      {
+        "path": "assets/awards/ispd-2026/2026-ispd-contest-certificate-1.pdf",
+        "status": 404,
+        "removed": true
+      },
+      {
+        "path": "awards/ispd-2026.html",
+        "status": 404,
+        "removed": true
+      }
+    ]
+  },
   "browser": [
     {
       "width": 390,
