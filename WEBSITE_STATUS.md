@@ -1,13 +1,19 @@
 # 个人主页进度与维护规范
 
-更新日期：2026-11-30。本文用于继续维护当前网站；以后开始更新前，先阅读本文，再检查实际仓库和线上内容。
+更新日期：2026-12-06。本文用于继续维护当前网站；以后开始更新前，先阅读本文，再检查实际仓库和线上内容。
 
 - 网站：[wqtang.com](https://wqtang.com/)
 - 公开仓库：[wuqian-tang/wuqian-tang.github.io](https://github.com/wuqian-tang/wuqian-tang.github.io)
 - 发布分支：`master`；GitHub Actions 只发布 `site/`。
 - 用户已授权上线、公开网页仓库和继续修改当前网站。原始个人资料仓库保持 private。
 
-## Introduction to Programming 专场问卷（2026-11-30，最新）
+## 移除 ISPD Contest 奖项（2026-12-06，最新）
+
+- 用户要求从网页删除 ISPD Contest。已从 Awards → More 删除 Second Place, ISPD Contest（ispd-2026）；主列表 9 项沿用，More 24 → 23 项，其余记录与倒序保持。
+- 移除公开独立图库、证书 PDF、JPEG 来源与 WebP 预览，并从公开资产清单和生效的旧网址转址表删除对应记录；首页媒体注册与 sitemap 随构建去除该奖项。content/image-previews.json 属于历史优化报告，旧维护记录也保留，均不会发布为网页内容。
+- 更新日期为 2026-12-06，页脚自动变为 Updated December 2026。CV、私人获奖原件、About 获奖统计及其他栏目数据沿用；本次只移除公开网页中的该奖项。核验仅删除该奖项与更新日期，其他 profile 栏位完全一致；公开文件 335 → 331，删除该奖项四份文件，仅首页、404 转址与 sitemap 改变，其余 328 份原字节保持。390px 深色／1440px 浅色 Chromium 预览确认 9 项 Selected、23 项 More，More／Less、排版与脚本正常。构建／公开清单及 diff 检查通过，记录见 preview/remove-ispd-validation.json。部署和线上核验待补记。
+
+## Introduction to Programming 专场问卷（2026-11-30）
 
 - 用户确认公开 session-questionnaire (5).pdf 的完整三页，包含全部匿名回覆；不是只公开第一页摘要。已核对课程为 Introduction to Programming，11510EE231001，Fall 2026，教师 Prof. Yu-Guang Chen，Department of Electrical Engineering。问卷主题为 Special Session on Vibe Coding，74 / 110 回覆；首页只增加资源链接，不列评分、图表或额外段落。
 - Teaching 对应课程原教师／系所行的 Course Website 后增加 [Session Feedback]，沿用同一 inline-flow 分组、点分隔、窄屏换行与既有字体。新链接用 aria-label / title 标明 Vibe Coding 和 Fall 2026；PDF 新分页打开，noopener noreferrer，无下载按钮。其余五门课和五个 Student Evaluations 沿用。

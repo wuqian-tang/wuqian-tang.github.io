@@ -102,15 +102,6 @@
     "source": "2026-03-28_Hsinchu_City_Outstanding_College_Youth_Award/Photo_Hsinchu_City_Outstanding_College_Youth_Award_3.jpg"
   },
   {
-    "path": "assets/awards/ispd-2026/2026-ispd-contest-certificate-1.pdf",
-    "sha256": "a5bea4967a723e5bde76140b72970c1a5daf7c8badb324a68d489986a8cf85f2",
-    "source": "2026-03-18_ISPD_Contest_2nd_Place/Certificate_2026_ISPD_Contest_2nd_Place_EN.pdf"
-  },
-  {
-    "path": "assets/awards/ispd-2026/2026-ispd-contest-certificate-1-preview.jpg",
-    "sha256": "390c7f44ead17f23669907b8f6bf9eecfcfb9395fc5b1b00062b8aef18099542"
-  },
-  {
     "path": "assets/awards/iccad-contest-2025/2025-iccad-contest-certificate-1.pdf",
     "sha256": "ff2e81cd0011d0a0cfd81d8d1e4f9fc7897acb86ceefe0c3a5518086f16a4068",
     "source": "2025-10-26_ICCAD_CAD_Contest_Problem_A_2nd_Place/Certificate_2025_ICCAD_CAD_Contest_Problem_A_2nd_Place_EN.pdf"
@@ -721,15 +712,6 @@
     "width": 1600,
     "height": 1200,
     "encoding": "WebP quality 86, method 6, EXIF-transposed, max edge 1600px"
-  },
-  {
-    "path": "assets/awards/ispd-2026/2026-ispd-contest-certificate-1-preview.webp",
-    "sha256": "289f97387709e4f53ccc960d206f9d5c739321d9bb5acc2d132beb1085570483",
-    "derived_from": "assets/awards/ispd-2026/2026-ispd-contest-certificate-1-preview.jpg",
-    "source_sha256": "390c7f44ead17f23669907b8f6bf9eecfcfb9395fc5b1b00062b8aef18099542",
-    "width": 1800,
-    "height": 1273,
-    "encoding": "WebP quality 90, method 6, EXIF-transposed, max edge 1800px"
   },
   {
     "path": "assets/awards/iccad-contest-2025/2025-iccad-contest-certificate-1-preview.webp",

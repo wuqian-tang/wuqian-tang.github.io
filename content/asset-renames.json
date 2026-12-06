@@ -632,24 +632,6 @@
       "compatibility": "browser-redirect"
     },
     {
-      "from": "assets/awards/ispd-2026/certificate-1-preview.jpg",
-      "to": "assets/awards/ispd-2026/2026-ispd-contest-certificate-1-preview.jpg",
-      "sha256": "390c7f44ead17f23669907b8f6bf9eecfcfb9395fc5b1b00062b8aef18099542",
-      "compatibility": "browser-redirect"
-    },
-    {
-      "from": "assets/awards/ispd-2026/certificate-1-preview.webp",
-      "to": "assets/awards/ispd-2026/2026-ispd-contest-certificate-1-preview.webp",
-      "sha256": "289f97387709e4f53ccc960d206f9d5c739321d9bb5acc2d132beb1085570483",
-      "compatibility": "browser-redirect"
-    },
-    {
-      "from": "assets/awards/ispd-2026/certificate-1.pdf",
-      "to": "assets/awards/ispd-2026/2026-ispd-contest-certificate-1.pdf",
-      "sha256": "a5bea4967a723e5bde76140b72970c1a5daf7c8badb324a68d489986a8cf85f2",
-      "compatibility": "browser-redirect"
-    },
-    {
       "from": "assets/awards/iwls-2026/certificate-1-preview.webp",
       "to": "assets/awards/iwls-2026/2026-iwls-contest-certificate-1-preview.webp",
       "sha256": "4ad89b0afeb50d6819916e0844fafcf58f9cc4562ea8def790aedadee4ba36d2",

@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-06",
+  "removed_award": "ispd-2026",
+  "selected_awards": 9,
+  "more_awards": 23,
+  "removed_files": [
+    "assets/awards/ispd-2026/2026-ispd-contest-certificate-1-preview.jpg",
+    "assets/awards/ispd-2026/2026-ispd-contest-certificate-1-preview.webp",
+    "assets/awards/ispd-2026/2026-ispd-contest-certificate-1.pdf",
+    "awards/ispd-2026.html"
+  ],
+  "changed_existing_files": [
+    "404.html",
+    "index.html",
+    "sitemap.xml"
+  ],
+  "unchanged_existing_files": 328,
+  "public_files_before": 335,
+  "public_files_after": 331,
+  "other_profile_fields_unchanged": true,
+  "private_archive_and_cv_unchanged": true,
+  "build_and_allowlist": "passed",
+  "deployment": "pending",
+  "browser": [
+    {
+      "width": 390,
+      "colorScheme": "dark",
+      "selected": 9,
+      "more": 23,
+      "moreLessWorks": true,
+      "noOverflow": true,
+      "noScriptErrors": true
+    },
+    {
+      "width": 1440,
+      "colorScheme": "light",
+      "selected": 9,
+      "more": 23,
+      "moreLessWorks": true,
+      "noOverflow": true,
+      "noScriptErrors": true
+    }
+  ]
+}
