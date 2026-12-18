@@ -1355,9 +1355,9 @@
   },
   {
     "path": "files/Wuqian_Tang_CV.pdf",
-    "sha256": "31ffea3501eca918d8fed331df85cb834311a271c628b277c228e91618757894",
+    "sha256": "4cb8375292dafb770be6a2de24180de429dee2e661d830f93d24855cda4f0575",
     "compatibility_alias_for": "files/cv-wqtang.pdf",
-    "bytes": 125144,
+    "bytes": 126059,
     "source": "Public full CV from content/Wuqian_Tang_Public_CV.tex; author-reviewed C20/DATE 2027 added 2026-11-24; 25 publications and 19 award descriptions; two public email addresses, no telephone."
   },
   {
@@ -1683,9 +1683,9 @@
   },
   {
     "path": "files/cv-wqtang.pdf",
-    "sha256": "31ffea3501eca918d8fed331df85cb834311a271c628b277c228e91618757894",
+    "sha256": "4cb8375292dafb770be6a2de24180de429dee2e661d830f93d24855cda4f0575",
     "source": "Public full CV from content/Wuqian_Tang_Public_CV.tex; author-reviewed C20/DATE 2027 added 2026-11-24; 25 publications and 19 award descriptions; two public email addresses, no telephone.",
-    "bytes": 125144
+    "bytes": 126059
   },
   {
     "path": "files/slides/2026-mlcad-tapco-slides.pdf",
@@ -1811,8 +1811,8 @@
   },
   {
     "path": "files/cv.pdf",
-    "sha256": "31ffea3501eca918d8fed331df85cb834311a271c628b277c228e91618757894",
-    "bytes": 125144,
+    "sha256": "4cb8375292dafb770be6a2de24180de429dee2e661d830f93d24855cda4f0575",
+    "bytes": 126059,
     "compatibility_alias_for": "files/cv-wqtang.pdf",
     "source": "Public full CV from content/Wuqian_Tang_Public_CV.tex; author-reviewed C20/DATE 2027 added 2026-11-24; 25 publications and 19 award descriptions; two public email addresses, no telephone."
   },

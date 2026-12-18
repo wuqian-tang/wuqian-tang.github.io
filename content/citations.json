@@ -176,10 +176,11 @@
     ]
   },
   "p1": {
-    "bibtex": "@misc{trinity2026,\n  author = {Yeh, Shih-Ying and Wang, Tzu-Sian and Wang, Xuehai and Lee, Jia-Hua and Kaplan, Daniel Z. and Xu, Ming-Qi and Tang, Wuqian and Wang, Chun-Yao and Lai, Shang-Hong and Lee, Chun-Yi},\n  title = {{Trinity: One Differentiable Physics for Training, Refining and Scoring Generative Floorplanners}},\n  year = {2026},\n  eprint = {2610.04957},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.LG},\n  url = {https://arxiv.org/abs/2610.04957},\n  note = {arXiv preprint}\n}\n",
-    "verified_on": "2026-10-06",
+    "bibtex": "@inproceedings{trinity2027,\n  author = {Yeh, Shih-Ying and Wang, Tzu-Sian and Wang, Xuehai and Lee, Jia-Hua and Kaplan, Daniel Z. and Xu, Ming-Qi and Tang, Wuqian and Wang, Chun-Yao and Lai, Shang-Hong and Lee, Chun-Yi},\n  title = {{Trinity: One Differentiable Physics for Training, Refining and Scoring Generative Floorplanners}},\n  booktitle = {International Conference on Learning Representations},\n  year = {2027},\n  url = {https://arxiv.org/abs/2610.04957},\n  note = {To appear}\n}\n",
+    "verified_on": "2026-12-18",
     "sources": [
-      "https://arxiv.org/bibtex/2610.04957",
+      "Owner-provided ICLR 2027 acceptance email dated 2026-12-17, submission 12641",
+      "https://iclr.cc/Conferences/2027",
       "https://arxiv.org/abs/2610.04957",
       "site/files/papers/2026-arxiv-trinity.pdf"
     ]

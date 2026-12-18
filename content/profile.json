@@ -6,7 +6,7 @@
   "university": "National Tsing Hua University",
   "location": "Hsinchu, Taiwan",
   "email": "wqtang@cs.nthu.edu.tw",
-  "updated": "2026-12-06",
+  "updated": "2026-12-18",
   "site_url": "https://wqtang.com",
   "profiles": [
     {
@@ -97,6 +97,28 @@
   ],
   "news": [
     {
+      "date": "Dec 2026",
+      "datetime": "2026-12-17",
+      "text": "Our paper Trinity has been accepted to ICLR 2027.",
+      "resources": [
+        {
+          "label": "Project",
+          "url": "projects/trinity/",
+          "description": "Trinity project page"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2610.04957",
+          "description": "Trinity arXiv preprint"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Kohaku-Lab/Trinity",
+          "description": "Trinity official code repository"
+        }
+      ]
+    },
+    {
       "date": "Nov 2026",
       "datetime": "2026-11-10",
       "text": "TAPCO-G, our new preprint on LLM-guided timing and power co-optimization, is now available on arXiv.",
@@ -134,28 +156,6 @@
         {
           "label": "Code",
           "url": "https://github.com/wuqian-tang/RTLREX"
-        }
-      ]
-    },
-    {
-      "date": "Oct 2026",
-      "datetime": "2026-10-04",
-      "text": "Trinity, our new preprint on generative floorplanning, is now available on arXiv.",
-      "resources": [
-        {
-          "label": "Project",
-          "url": "projects/trinity/",
-          "description": "Trinity project page"
-        },
-        {
-          "label": "arXiv",
-          "url": "https://arxiv.org/abs/2610.04957",
-          "description": "Trinity arXiv preprint"
-        },
-        {
-          "label": "Code",
-          "url": "https://github.com/Kohaku-Lab/Trinity",
-          "description": "Trinity official code repository"
         }
       ]
     },
@@ -236,6 +236,40 @@
   ],
   "publications": [
     {
+      "id": "p1",
+      "label": "C21",
+      "type": "conference",
+      "authors": "Shih-Ying Yeh*, Tzu-Sian Wang*, Xuehai Wang, Jia-Hua Lee, Daniel Z. Kaplan, Ming-Qi Xu, Wuqian Tang, Chun-Yao Wang, Shang-Hong Lai, Chun-Yi Lee",
+      "title": "Trinity: One Differentiable Physics for Training, Refining and Scoring Generative Floorplanners",
+      "venue": "International Conference on Learning Representations",
+      "acronym": "ICLR",
+      "year": 2027,
+      "details": "Apr. 26–30, 2027",
+      "status": "To appear",
+      "selected": false,
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2610.04957"
+        },
+        {
+          "label": "PDF",
+          "url": "files/papers/2026-arxiv-trinity.pdf"
+        },
+        {
+          "label": "Project",
+          "url": "projects/trinity/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Kohaku-Lab/Trinity"
+        }
+      ],
+      "pdf_source": "https://arxiv.org/pdf/2610.04957",
+      "arxiv_id": "2610.04957",
+      "version": "v1"
+    },
+    {
       "id": "c20",
       "label": "C20",
       "authors": "Ming-Yang Zheng, Yi-Ting Li, Wuqian Tang, Yung-Chih Chen, Chun-Yao Wang",
@@ -253,7 +287,7 @@
     },
     {
       "id": "p3",
-      "label": "P3",
+      "label": "P2",
       "type": "preprint",
       "authors": "Wuqian Tang, Zixiao Wang, Che-Chien Lin, Fong-Hua Fu, Laura Angélica Shion-Korsak, Xinyun Zhang, Bei Yu, Chun-Yao Wang",
       "title": "TAPCO-G: LLM-Guided Design-Adaptive Timing and Power Co-Optimization with Graph-Based Physical Priors",
@@ -279,7 +313,7 @@
     },
     {
       "id": "p2",
-      "label": "P2",
+      "label": "P1",
       "type": "preprint",
       "authors": "Wuqian Tang, Fangzhou Liu, Ruijie Wang, TingTing Hwang, Bei Yu, Chun-Yao Wang",
       "title": "RTLREX: LLM-Guided Framework for Exact High-Level RTL Recovery",
@@ -309,40 +343,6 @@
       "code_verified_on": "2026-11-10",
       "code_source": "Official arXiv v1 paper, software companion statement: https://github.com/wuqian-tang/RTLREX; public README matches the paper title.",
       "pdf_verified_on": "2026-11-23"
-    },
-    {
-      "id": "p1",
-      "label": "P1",
-      "type": "preprint",
-      "authors": "Shih-Ying Yeh*, Tzu-Sian Wang*, Xuehai Wang, Jia-Hua Lee, Daniel Z. Kaplan, Ming-Qi Xu, Wuqian Tang, Chun-Yao Wang, Shang-Hong Lai, Chun-Yi Lee",
-      "title": "Trinity: One Differentiable Physics for Training, Refining and Scoring Generative Floorplanners",
-      "venue": "arXiv",
-      "acronym": "arXiv",
-      "year": 2026,
-      "details": "arXiv:2610.04957 · Submitted Oct. 4, 2026",
-      "status": "Preprint",
-      "selected": false,
-      "links": [
-        {
-          "label": "arXiv",
-          "url": "https://arxiv.org/abs/2610.04957"
-        },
-        {
-          "label": "PDF",
-          "url": "files/papers/2026-arxiv-trinity.pdf"
-        },
-        {
-          "label": "Project",
-          "url": "projects/trinity/"
-        },
-        {
-          "label": "Code",
-          "url": "https://github.com/Kohaku-Lab/Trinity"
-        }
-      ],
-      "pdf_source": "https://arxiv.org/pdf/2610.04957",
-      "arxiv_id": "2610.04957",
-      "version": "v1"
     },
     {
       "id": "j2",
