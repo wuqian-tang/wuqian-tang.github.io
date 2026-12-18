@@ -1358,7 +1358,7 @@
     "sha256": "4cb8375292dafb770be6a2de24180de429dee2e661d830f93d24855cda4f0575",
     "compatibility_alias_for": "files/cv-wqtang.pdf",
     "bytes": 126059,
-    "source": "Public full CV from content/Wuqian_Tang_Public_CV.tex; author-reviewed C20/DATE 2027 added 2026-11-24; 25 publications and 19 award descriptions; two public email addresses, no telephone."
+    "source": "Public full CV from content/Wuqian_Tang_Public_CV.tex; Trinity accepted to ICLR 2027, displayed C21, updated 2026-12-18; 21 conference papers, 2 journal papers, 2 preprints, 19 award descriptions; two public email addresses, no telephone."
   },
   {
     "path": "files/papers/C1-Reverse-Engineering.pdf",
@@ -1684,7 +1684,7 @@
   {
     "path": "files/cv-wqtang.pdf",
     "sha256": "4cb8375292dafb770be6a2de24180de429dee2e661d830f93d24855cda4f0575",
-    "source": "Public full CV from content/Wuqian_Tang_Public_CV.tex; author-reviewed C20/DATE 2027 added 2026-11-24; 25 publications and 19 award descriptions; two public email addresses, no telephone.",
+    "source": "Public full CV from content/Wuqian_Tang_Public_CV.tex; Trinity accepted to ICLR 2027, displayed C21, updated 2026-12-18; 21 conference papers, 2 journal papers, 2 preprints, 19 award descriptions; two public email addresses, no telephone.",
     "bytes": 126059
   },
   {
@@ -1814,7 +1814,7 @@
     "sha256": "4cb8375292dafb770be6a2de24180de429dee2e661d830f93d24855cda4f0575",
     "bytes": 126059,
     "compatibility_alias_for": "files/cv-wqtang.pdf",
-    "source": "Public full CV from content/Wuqian_Tang_Public_CV.tex; author-reviewed C20/DATE 2027 added 2026-11-24; 25 publications and 19 award descriptions; two public email addresses, no telephone."
+    "source": "Public full CV from content/Wuqian_Tang_Public_CV.tex; Trinity accepted to ICLR 2027, displayed C21, updated 2026-12-18; 21 conference papers, 2 journal papers, 2 preprints, 19 award descriptions; two public email addresses, no telephone."
   },
   {
     "path": "assets/images/social-preview-20261025-v1.png",
@@ -1943,5 +1943,29 @@
     "session": "Special Session on Vibe Coding",
     "verified_on": "2026-11-30",
     "encoding": "Original PDF bytes retained, all three pages and anonymous comments; no extraction, redaction or re-export"
+  },
+  {
+    "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-slides.pdf",
+    "sha256": "6e50095ebf8c240da48383b01f23710f62a7aa3c484883c5b5dbe91280faf8bd",
+    "source": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Slides_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_EN.pdf",
+    "bytes": 1272318,
+    "pages": 20,
+    "course_code": "11510EE231001",
+    "term": "Fall 2026",
+    "session": "Vibe Coding II",
+    "verified_on": "2026-12-18",
+    "encoding": "Original PDF bytes retained, all pages; no extraction, redaction or re-export"
+  },
+  {
+    "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
+    "sha256": "97a542451cf638ca0f89ac19f3a26fb750a433bb8981c88857e9275003e82259",
+    "source": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Questionnaire_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_ZH_EN.pdf",
+    "bytes": 42102,
+    "pages": 3,
+    "course_code": "11510EE231001",
+    "term": "Fall 2026",
+    "session": "Vibe Coding II",
+    "verified_on": "2026-12-18",
+    "encoding": "Original PDF bytes retained, all pages; no extraction, redaction or re-export"
   }
 ]

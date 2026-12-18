@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-18",
+  "publication_labels": {
+    "p1": {
+      "title": "Trinity",
+      "label": "C21",
+      "venue": "ICLR 2027",
+      "status": "To appear"
+    },
+    "p2": {
+      "title": "RTLREX",
+      "label": "P1"
+    },
+    "p3": {
+      "title": "TAPCO-G",
+      "label": "P2"
+    }
+  },
+  "stable_paper_addresses": true,
+  "research_data_and_html_byte_identical": true,
+  "selected_publications": 4,
+  "more_publications": 21,
+  "news_items": 8,
+  "old_trinity_news_removed": true,
+  "new_pdf_originals": [
+    {
+      "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-slides.pdf",
+      "sha256": "6e50095ebf8c240da48383b01f23710f62a7aa3c484883c5b5dbe91280faf8bd",
+      "source": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Slides_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_EN.pdf",
+      "bytes": 1272318,
+      "pages": 20,
+      "course_code": "11510EE231001",
+      "term": "Fall 2026",
+      "session": "Vibe Coding II",
+      "verified_on": "2026-12-18",
+      "encoding": "Original PDF bytes retained, all pages; no extraction, redaction or re-export",
+      "original_filename": "2026Fall_EE2310_ITP_Vibe_Coding_II.pdf"
+    },
+    {
+      "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
+      "sha256": "97a542451cf638ca0f89ac19f3a26fb750a433bb8981c88857e9275003e82259",
+      "source": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Questionnaire_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_ZH_EN.pdf",
+      "bytes": 42102,
+      "pages": 3,
+      "course_code": "11510EE231001",
+      "term": "Fall 2026",
+      "session": "Vibe Coding II",
+      "verified_on": "2026-12-18",
+      "encoding": "Original PDF bytes retained, all pages; no extraction, redaction or re-export",
+      "original_filename": "session-questionnaire (7).pdf"
+    }
+  ],
+  "public_cv_pages": 4,
+  "private_cv_pages": 4,
+  "public_cv_publications": 25,
+  "private_cv_publications": 24,
+  "other_cv_records_and_frozen_archives_unchanged": true,
+  "five_other_courses_byte_identical": true,
+  "unit_tests": {
+    "methods": 10,
+    "initial_red_failures": 31,
+    "legacy_methods_passed_before": 5,
+    "result": "all 10 pass"
+  },
+  "public_files_before": 331,
+  "public_files_after": 333,
+  "changed_existing_files": [
+    "files/Wuqian_Tang_CV.pdf",
+    "files/cv-wqtang.pdf",
+    "files/cv.pdf",
+    "index.html",
+    "projects/trinity/index.html",
+    "sitemap.xml"
+  ],
+  "unchanged_existing_files": 325,
+  "added_public_files": [
+    "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
+    "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-slides.pdf"
+  ],
+  "build_and_allowlist": "passed",
+  "deployment": "pending",
+  "browser": {
+    "base": "http://127.0.0.1:8895/",
+    "layouts": [
+      {
+        "width": 320,
+        "colorScheme": "light",
+        "materialsOrder": true,
+        "matchingTypography": true,
+        "boundSessionColons": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "stablePaperLinks": true,
+        "labelsAndNewsCorrect": true,
+        "realPdfPopupsAndHashes": false,
+        "sharedBibtexClipboard": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 320,
+        "colorScheme": "dark",
+        "materialsOrder": true,
+        "matchingTypography": true,
+        "boundSessionColons": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "stablePaperLinks": true,
+        "labelsAndNewsCorrect": true,
+        "realPdfPopupsAndHashes": false,
+        "sharedBibtexClipboard": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 390,
+        "colorScheme": "light",
+        "materialsOrder": true,
+        "matchingTypography": true,
+        "boundSessionColons": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "stablePaperLinks": true,
+        "labelsAndNewsCorrect": true,
+        "realPdfPopupsAndHashes": false,
+        "sharedBibtexClipboard": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 390,
+        "colorScheme": "dark",
+        "materialsOrder": true,
+        "matchingTypography": true,
+        "boundSessionColons": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "stablePaperLinks": true,
+        "labelsAndNewsCorrect": true,
+        "realPdfPopupsAndHashes": true,
+        "sharedBibtexClipboard": true,
+        "scriptErrors": []
+      },
+      {
+        "width": 768,
+        "colorScheme": "light",
+        "materialsOrder": true,
+        "matchingTypography": true,
+        "boundSessionColons": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "stablePaperLinks": true,
+        "labelsAndNewsCorrect": true,
+        "realPdfPopupsAndHashes": false,
+        "sharedBibtexClipboard": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 768,
+        "colorScheme": "dark",
+        "materialsOrder": true,
+        "matchingTypography": true,
+        "boundSessionColons": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "stablePaperLinks": true,
+        "labelsAndNewsCorrect": true,
+        "realPdfPopupsAndHashes": false,
+        "sharedBibtexClipboard": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 1440,
+        "colorScheme": "light",
+        "materialsOrder": true,
+        "matchingTypography": true,
+        "boundSessionColons": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "stablePaperLinks": true,
+        "labelsAndNewsCorrect": true,
+        "realPdfPopupsAndHashes": true,
+        "sharedBibtexClipboard": true,
+        "scriptErrors": []
+      },
+      {
+        "width": 1440,
+        "colorScheme": "dark",
+        "materialsOrder": true,
+        "matchingTypography": true,
+        "boundSessionColons": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "stablePaperLinks": true,
+        "labelsAndNewsCorrect": true,
+        "realPdfPopupsAndHashes": false,
+        "sharedBibtexClipboard": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 2560,
+        "colorScheme": "light",
+        "materialsOrder": true,
+        "matchingTypography": true,
+        "boundSessionColons": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "stablePaperLinks": true,
+        "labelsAndNewsCorrect": true,
+        "realPdfPopupsAndHashes": false,
+        "sharedBibtexClipboard": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 2560,
+        "colorScheme": "dark",
+        "materialsOrder": true,
+        "matchingTypography": true,
+        "boundSessionColons": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "stablePaperLinks": true,
+        "labelsAndNewsCorrect": true,
+        "realPdfPopupsAndHashes": false,
+        "sharedBibtexClipboard": false,
+        "scriptErrors": []
+      }
+    ],
+    "noJavaScriptPdfNewTab": true,
+    "noJavaScriptCitation": true,
+    "noJavaScriptClick": "Native forced click after visible bounds check bypasses the Playwright no-JS animation stability wait."
+  }
+}

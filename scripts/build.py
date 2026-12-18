@@ -202,14 +202,46 @@ def timeline(item):
     date = esc(re.sub(r'\s*–\s*', ' – ', item['date']))
     return f'<article class="timeline-item"><div class="timeline-top"><h4>{esc(item["title"])}</h4><span class="timeline-date">{date}</span></div><p class="timeline-institution">{esc(item["institution"])}</p>{detail}</article>'
 
+def course_session_materials(item):
+    sessions = item['session_materials']
+    if not isinstance(sessions, list) or not sessions:
+        raise ValueError(f'Course session materials require a nonempty list: {item["title"]}')
+    groups = []
+    for session in sessions:
+        if not isinstance(session, dict):
+            raise ValueError(f'Course session materials require complete objects: {item["title"]}')
+        name, terms = session.get('session'), session.get('terms')
+        if (not isinstance(name, str) or not name.strip()
+                or not isinstance(terms, list) or not terms
+                or any(term not in item['terms'].split(', ') for term in terms)):
+            raise ValueError(f'Course session materials require a name and matching terms: {item["title"]}')
+        name = name.strip()
+        resources = [('Slides', session['slides_url'])] if 'slides_url' in session else []
+        resources.append(('Feedback', session.get('feedback_url')))
+        links = []
+        for kind, url in resources:
+            if (not isinstance(url, str) or not re.fullmatch(r'files/teaching/[a-z0-9-]+\.pdf', url)
+                    or not (SITE / url).is_file()):
+                raise ValueError(f'Course session materials require existing local teaching PDFs: {item["title"]}')
+            description = name + ' · ' + ', '.join(terms)
+            label = kind + ' for ' + item['title'] + ' (' + description + ')'
+            links.append(f'<a class="course-website course-session-{kind.lower()}" href="{esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="{esc(label)}" title="{esc(description)}">[{kind}]</a>')
+        groups.append(inline_group(esc(name) + ': ' + links[0],
+                                   ' ' + ' '.join(links[1:]) if len(links) > 1 else '', separator='·'))
+    return ' '.join(groups)
+
 def course(item):
+    if 'session_materials' in item and 'session_feedback' in item:
+        raise ValueError(f'Course must choose session materials or legacy feedback: {item["title"]}')
     website = ''
+    website_link = ''
     if item.get('website_url'):
         url = item['website_url']
         if urlsplit(url).scheme != 'https' or not urlsplit(url).netloc:
             raise ValueError(f'Course website requires an absolute HTTPS URL: {item["title"]}')
         label = 'Course website for ' + item['title']
         link = f'<a class="course-website" href="{esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="{esc(label)}">[Course Website]</a>'
+        website_link = link
         website = ' ' + inline_group(link, separator='·')
     evaluation = item.get('student_evaluations')
     resource = ''
@@ -240,9 +272,15 @@ def course(item):
         label = 'Session feedback for ' + item['title'] + ' (' + description + ')'
         link = f'<a class="course-website course-session-feedback" href="{esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="{esc(label)}" title="{esc(description)}">[Session Feedback]</a>'
         feedback_resource = ' ' + inline_group(link, separator='·')
+    materials = ''
+    if 'session_materials' in item:
+        groups = course_session_materials(item)
+        first = inline_group(website_link) + ' ' if website_link else ''
+        materials = '<p class="course-instructors course-materials" data-inline-flow>' + first + groups + '</p>'
+        website = ''
     instructors = '<span class="inline-flow-group">' + esc(item['instructors']) + '</span>'
     department = inline_group('<span class="course-department">' + esc(item['department']) + '</span>', separator='·')
-    return f'<li><div><p class="course-name">{esc(item["title"])}</p><p class="course-instructors" data-inline-flow>{instructors} {department}{website}{resource}{feedback_resource}</p></div><p class="course-terms">{esc(item["terms"])}</p></li>'
+    return f'<li><div><p class="course-name">{esc(item["title"])}</p><p class="course-instructors" data-inline-flow>{instructors} {department}{website}{resource}{feedback_resource}</p>{materials}</div><p class="course-terms">{esc(item["terms"])}</p></li>'
 
 def image_sitemap(profile, projects):
     namespace = 'http://www.sitemaps.org/schemas/sitemap/0.9'

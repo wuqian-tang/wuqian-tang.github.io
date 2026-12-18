@@ -1,13 +1,23 @@
 # 个人主页进度与维护规范
 
-更新日期：2026-12-06。本文用于继续维护当前网站；以后开始更新前，先阅读本文，再检查实际仓库和线上内容。
+更新日期：2026-12-18。本文用于继续维护当前网站；以后开始更新前，先阅读本文，再检查实际仓库和线上内容。
 
 - 网站：[wqtang.com](https://wqtang.com/)
 - 公开仓库：[wuqian-tang/wuqian-tang.github.io](https://github.com/wuqian-tang/wuqian-tang.github.io)
 - 发布分支：`master`；GitHub Actions 只发布 `site/`。
 - 用户已授权上线、公开网页仓库和继续修改当前网站。原始个人资料仓库保持 private。
 
-## 移除 ISPD Contest 奖项（2026-12-06，最新）
+## Trinity / ICLR 2027 与 Vibe Coding II（2026-12-18，最新）
+
+- 用户已确认新版方案并授权执行、两个仓库同步和上线。Trinity 从 P1 预印本转为 C21 / ICLR 2027 / To appear，仍在 More；RTLREX、TAPCO-G 显示编号依次改为 P1、P2，其余 C/J 编号沿用。内部 id p1/p2/p3 是稳定网址标识，不随显示编号改变，避免旧网址指错论文。Research Interests 的数据、生成 HTML、文字、href 与顺序逐字节保持；四篇 Selected 与 21 篇 More 保持。
+- 删去原十月 Trinity 预印本 News，在顶部加入 Dec 2026 / `Our paper Trinity has been accepted to ICLR 2027.`，资源 Project / arXiv / Code，内部日期为邮件日期 2026-12-17；News 仍八条。录取依据为用户提供的通知，会议全名与 Apr. 26–30, 2027 经 https://iclr.cc/Conferences/2027 核对。尚未补未经核验的 OpenReview、DOI 或展示类型。
+- 主页与项目页共享 p1 引用，改为 @inproceedings / trinity2027 / International Conference on Learning Representations / 2027 / note=To appear。项目状态、摘要与分享摘要同步为 ICLR 2027 已录取；保留现有 arXiv v1 PDF 和 datePublished 2026-10-04，不将录取日当成正式发表日。科学内容、配图、分享图片、版式和脚本沿用。
+- 两套 Full CV 各自原稿修改：Conference Papers 顶部加入 C21，Preprints 移除原 Trinity 并将两篇改为 P2/P1；其余章节及论文记录归一化比较相同。两套均编译两次、保持四页，公开仍 25 篇，私人 24 篇；无 Overfull 或缺字警告，原联系方式及私人／公开差异保留。三个公开 CV 字节相同，LaTeX 包与 Website_Preview.zip 中现用 CV 同步；两页冻结归档与 Original 原字节保持。
+- Introduction to Programming 继续为 Fall 2026 / Prof. Yu-Guang Chen / Department of Electrical Engineering。新增独立资源行 `[Course Website] · Vibe Coding I: [Feedback] · Vibe Coding II: [Slides] [Feedback]`；第一份完整问卷及原网址保留。第二次资料为 20 页投影片与完整三页匿名问卷，私人原字节归档在 Teaching/2026_Fall_NTHU_Introduction_to_Programming/，公开为 files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-{slides,feedback}.pdf。没有截取、压缩、改写或删评语，首页不列评分；外层重复文件待推送和线上核验后清理。
+- session_materials 使用显式 session / terms / feedback_url / 可选 slides_url，拒绝空或不完整数据、非匹配学期、外部／穿越／缺失／非 PDF 路径；旧 session_feedback 行为保留，两种字段不能并存。新增行为测试先出现 31 个预期失败，五个旧测试继续通过；实现后十个方法全部通过。原有另外五门课的生成 HTML 原字节保持。复用既有 inline-flow 和课程字号，不改 CSS／JS。
+- 资料日期与 sitemap 同步为 2026-12-18；公开文件 331 → 333，新增两份教学 PDF，旧文件只有首页、sitemap、Trinity 项目页与三份 CV 改变，其余 325 份原字节保持。manifest 283 → 285，仅新增两份 PDF 与刷新三份 CV 摘要。验证记录为 preview/iclr2027-teaching-validation.json；计划与规范见 docs/superpowers/{plans,specs}/2026-12-18-iclr2027-teaching*。320／390／768／1440／2560px 深浅色十组 Chromium 模拟通过；新旧三份教学 PDF 共六次真实新分页与 HTTP/MIME/SHA 校验、两组主页与项目页共享 BibTeX 实际复制、C21/P1/P2 标签与原锚点、More、News 替换、项目状态、无 JS 的 PDF 和原生引文均通过；没有横向溢出、行首孤立分隔符或脚本错误。已查看手机／桌面资源行、论文条目及四页 CV。独立审阅及部署验证待补记。
+
+## 移除 ISPD Contest 奖项（2026-12-06）
 
 - 用户要求从网页删除 ISPD Contest。已从 Awards → More 删除 Second Place, ISPD Contest（ispd-2026）；主列表 9 项沿用，More 24 → 23 项，其余记录与倒序保持。
 - 移除公开独立图库、证书 PDF、JPEG 来源与 WebP 预览，并从公开资产清单和生效的旧网址转址表删除对应记录；首页媒体注册与 sitemap 随构建去除该奖项。content/image-previews.json 属于历史优化报告，旧维护记录也保留，均不会发布为网页内容。

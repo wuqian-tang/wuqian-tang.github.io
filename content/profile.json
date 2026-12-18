@@ -853,13 +853,23 @@
       "terms": "Fall 2026",
       "department": "Department of Electrical Engineering",
       "website_url": "https://itp.wqtang.com/",
-      "session_feedback": {
-        "url": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
-        "terms": [
-          "Fall 2026"
-        ],
-        "session": "Vibe Coding"
-      }
+      "session_materials": [
+        {
+          "session": "Vibe Coding I",
+          "terms": [
+            "Fall 2026"
+          ],
+          "feedback_url": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf"
+        },
+        {
+          "session": "Vibe Coding II",
+          "terms": [
+            "Fall 2026"
+          ],
+          "slides_url": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-slides.pdf",
+          "feedback_url": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf"
+        }
+      ]
     },
     {
       "title": "Hardware Security",
