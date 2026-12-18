@@ -114,6 +114,43 @@ class SessionFeedbackTests(unittest.TestCase):
             with self.subTest(materials=materials), self.assertRaises(ValueError):
                 build.course(dict(self.course, session_materials=materials))
 
+    def test_two_recaps_render_before_matching_feedback_with_bound_titles(self):
+        materials = copy.deepcopy(self.materials)
+        materials[1].pop('slides_url')
+        recaps = ['files/teaching/2026-fall-vibe-coding-i-recap.pdf',
+                  'files/teaching/2026-fall-vibe-coding-ii-recap.pdf']
+        for session, path in zip(materials, recaps):
+            (build.SITE / path).touch()
+            session['recap_url'] = path
+        result = build.course(dict(self.course, session_materials=materials))
+        links = Anchors(result).links
+        self.assertEqual([link['href'] for link in links],
+                         ['https://itp.wqtang.com/', recaps[0], self.path,
+                          recaps[1], self.second_feedback])
+        self.assertEqual(re.findall(r'>\[(Course Website|Recap|Feedback)\]</a>', result),
+                         ['Course Website', 'Recap', 'Feedback', 'Recap', 'Feedback'])
+        self.assertNotIn('[Slides]', result)
+        for link in links:
+            self.assertEqual(link['target'], '_blank')
+            self.assertEqual(set(link['rel'].split()), {'noopener', 'noreferrer'})
+        for index, session in enumerate(materials):
+            for link in links[1 + index * 2:3 + index * 2]:
+                self.assertIn(session['session'], link['aria-label'])
+                self.assertIn('Fall 2026', link['aria-label'])
+            self.assertRegex(result, r'<span class="inline-flow-lead">'
+                             r'(?:<span[^>]*>.*?</span>)?' + session['session'] +
+                             r': <a[^>]*>\[Recap\]</a></span>')
+
+    def test_recaps_reject_unsafe_missing_and_empty_paths_in_either_session(self):
+        for index in range(2):
+            for url in [None, '', 'https://example.com/private.pdf', '../private.pdf',
+                        'files/teaching/../private.pdf', 'files/teaching/missing.pdf',
+                        'files/teaching/report.jpg']:
+                materials = copy.deepcopy(self.materials)
+                materials[index]['recap_url'] = url
+                with self.subTest(session=index, url=url), self.assertRaises(ValueError):
+                    build.course(dict(self.course, session_materials=materials))
+
     def test_session_materials_validate_both_resource_paths(self):
         for key in ['slides_url', 'feedback_url']:
             for url in [None, '', 'https://example.com/private.pdf', '../private.pdf',

@@ -216,7 +216,9 @@ def course_session_materials(item):
                 or any(term not in item['terms'].split(', ') for term in terms)):
             raise ValueError(f'Course session materials require a name and matching terms: {item["title"]}')
         name = name.strip()
-        resources = [('Slides', session['slides_url'])] if 'slides_url' in session else []
+        resources = [('Recap', session['recap_url'])] if 'recap_url' in session else []
+        if 'slides_url' in session:
+            resources.append(('Slides', session['slides_url']))
         resources.append(('Feedback', session.get('feedback_url')))
         links = []
         for kind, url in resources:

@@ -7,7 +7,15 @@
 - 发布分支：`master`；GitHub Actions 只发布 `site/`。
 - 用户已授权上线、公开网页仓库和继续修改当前网站。原始个人资料仓库保持 private。
 
-## Trinity / ICLR 2027 与 Vibe Coding II（2026-12-18，最新）
+## Vibe Coding 活动回顾（2026-12-18，最新）
+
+- 按审核方案，将 Introduction to Programming 的公开资源行改为 `[Course Website] · Vibe Coding I: [Recap] [Feedback] · Vibe Coding II: [Recap] [Feedback]`。两份新 Recap 分别为 8／11 页，原始 PDF 字节不变；第一份活动日期 Nov. 30, 2026，第二份 Dec. 17, 2026。完整两份三页 Feedback 及稳定网址均保留。
+- 新网址为 `files/teaching/2026-fall-introduction-to-programming-vibe-coding-{i,ii}-recap.pdf`，私人原件采用 `Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_{I,II}_EN.pdf`。旧 20 页 Vibe Coding II instructions 从公开目录与 manifest 移除，其私人 `Slides_..._II_EN.pdf` 完整保留；没有修改原 PDF 或问卷评语。
+- session_materials 增加可选 recap_url，顺序为 Recap / 可选 Slides / Feedback，沿用本地 PDF 路径验证、无障碍名称、新分页与现有排版。两项新增测试先出现 15 个预期失败，实现后 12 个方法全部通过；原有 Slides 与旧 feedback 渲染测试继续通过。
+- 公开文件 333 → 334，manifest 285 → 286。原有公开文件仅首页改变、旧 slides 移除，331 份其他文件逐字节保持；两份 Feedback、所有 CV、新闻、论文、Research、其他五门课程、项目页、sitemap、CSS／JS 均保持。私人基线 CV／Teaching 共 16 份文件摘要不变。后续替换 recap 时保留完整原件、同步 manifest 与来源摘要，不将活动回顾当成课程评量或助教奖。
+- 本轮验收记录为 `preview/vibe-recaps-validation.json`，截图 `preview/vibe-recaps-390-dark.png` 与 `preview/vibe-recaps-1440-light.png`。320／390／768／1440px 深浅色八组 Chromium 模拟通过，无横向溢出、行首孤立分隔符或脚本错误；两组桌面／手机共八次真实 PDF 新分页、HTTP/MIME/SHA 校验，以及无 JS 的 Recap 新分页均通过。旧公开 slides 在本地为 HTTP 404。发布、独立复核与线上核对结果在完成后补记。
+
+## Trinity / ICLR 2027 与 Vibe Coding II（2026-12-18）
 
 - 用户已确认新版方案并授权执行、两个仓库同步和上线。Trinity 从 P1 预印本转为 C21 / ICLR 2027 / To appear，仍在 More；RTLREX、TAPCO-G 显示编号依次改为 P1、P2，其余 C/J 编号沿用。内部 id p1/p2/p3 是稳定网址标识，不随显示编号改变，避免旧网址指错论文。Research Interests 的数据、生成 HTML、文字、href 与顺序逐字节保持；四篇 Selected 与 21 篇 More 保持。
 - 删去原十月 Trinity 预印本 News，在顶部加入 Dec 2026 / `Our paper Trinity has been accepted to ICLR 2027.`，资源 Project / arXiv / Code，内部日期为邮件日期 2026-12-17；News 仍八条。录取依据为用户提供的通知，会议全名与 Apr. 26–30, 2027 经 https://iclr.cc/Conferences/2027 核对。尚未补未经核验的 OpenReview、DOI 或展示类型。
