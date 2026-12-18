@@ -78,7 +78,146 @@
     "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-slides.pdf"
   ],
   "build_and_allowlist": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "status": "success",
+    "public_code_commit": "eb21eb1a30fb81e10cbcfa02d36ad4fe475559de",
+    "private_commit": "3ff9a9b22b7bcaade251856892ec716b61e11772",
+    "pages_run": 50196531645,
+    "pages_url": "https://github.com/wuqian-tang/wuqian-tang.github.io/actions/runs/50196531645",
+    "build_seconds": 19,
+    "deploy_seconds": 24,
+    "live_http": [
+      {
+        "path": "files/Wuqian_Tang_CV.pdf",
+        "url": "https://wqtang.com/files/Wuqian_Tang_CV.pdf",
+        "status": 200,
+        "sha256": "4cb8375292dafb770be6a2de24180de429dee2e661d830f93d24855cda4f0575",
+        "bytes": 126059,
+        "content_type": "application/pdf",
+        "matches_local": true,
+        "pages": 4
+      },
+      {
+        "path": "files/cv-wqtang.pdf",
+        "url": "https://wqtang.com/files/cv-wqtang.pdf",
+        "status": 200,
+        "sha256": "4cb8375292dafb770be6a2de24180de429dee2e661d830f93d24855cda4f0575",
+        "bytes": 126059,
+        "content_type": "application/pdf",
+        "matches_local": true,
+        "pages": 4
+      },
+      {
+        "path": "files/cv.pdf",
+        "url": "https://wqtang.com/files/cv.pdf",
+        "status": 200,
+        "sha256": "4cb8375292dafb770be6a2de24180de429dee2e661d830f93d24855cda4f0575",
+        "bytes": 126059,
+        "content_type": "application/pdf",
+        "matches_local": true,
+        "pages": 4
+      },
+      {
+        "path": "index.html",
+        "url": "https://wqtang.com/",
+        "status": 200,
+        "sha256": "4483ce099876372a23a7966c2d7c312bb764ece2a06df0aacf0a0680b205ab19",
+        "bytes": 178856,
+        "content_type": "text/html; charset=utf-8",
+        "matches_local": true
+      },
+      {
+        "path": "projects/trinity/index.html",
+        "url": "https://wqtang.com/projects/trinity/index.html",
+        "status": 200,
+        "sha256": "aa47cfb3defaeced04d0f7bfdf549532303907a2d2260f9dabb559486e25d30e",
+        "bytes": 32978,
+        "content_type": "text/html; charset=utf-8",
+        "matches_local": true
+      },
+      {
+        "path": "sitemap.xml",
+        "url": "https://wqtang.com/sitemap.xml",
+        "status": 200,
+        "sha256": "99218169ad952579b005f4bdb00c94759477d65cce18ddb88f225a46c3644787",
+        "bytes": 19170,
+        "content_type": "application/xml",
+        "matches_local": true
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
+        "status": 200,
+        "sha256": "97a542451cf638ca0f89ac19f3a26fb750a433bb8981c88857e9275003e82259",
+        "bytes": 42102,
+        "content_type": "application/pdf",
+        "matches_local": true,
+        "pages": 3
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-slides.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-slides.pdf",
+        "status": 200,
+        "sha256": "6e50095ebf8c240da48383b01f23710f62a7aa3c484883c5b5dbe91280faf8bd",
+        "bytes": 1272318,
+        "content_type": "application/pdf",
+        "matches_local": true,
+        "pages": 20
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+        "status": 200,
+        "sha256": "211c581e5fc444a7157a8a99e5fb278487c51c4682343767c4c7154001ecf9c1",
+        "bytes": 61387,
+        "content_type": "application/pdf",
+        "matches_local": true,
+        "pages": 3
+      }
+    ],
+    "live_browser": {
+      "base": "https://wqtang.com/",
+      "layouts": [
+        {
+          "width": 390,
+          "colorScheme": "dark",
+          "materialsOrder": true,
+          "matchingTypography": true,
+          "boundSessionColons": true,
+          "noLeadingSeparators": true,
+          "noOverflow": true,
+          "stablePaperLinks": true,
+          "labelsAndNewsCorrect": true,
+          "realPdfPopupsAndHashes": true,
+          "sharedBibtexClipboard": true,
+          "scriptErrors": []
+        },
+        {
+          "width": 1440,
+          "colorScheme": "light",
+          "materialsOrder": true,
+          "matchingTypography": true,
+          "boundSessionColons": true,
+          "noLeadingSeparators": true,
+          "noOverflow": true,
+          "stablePaperLinks": true,
+          "labelsAndNewsCorrect": true,
+          "realPdfPopupsAndHashes": true,
+          "sharedBibtexClipboard": true,
+          "scriptErrors": []
+        }
+      ],
+      "noJavaScriptPdfNewTab": true,
+      "noJavaScriptCitation": true,
+      "noJavaScriptClick": "Native forced click after visible bounds check bypasses the Playwright no-JS animation stability wait."
+    },
+    "local_cv_packages_match": true,
+    "outer_duplicates_removed_after_push_and_live_hash_checks": [
+      "2026Fall_EE2310_ITP_Vibe_Coding_II.pdf",
+      "session-questionnaire (7).pdf"
+    ],
+    "private_archive_repository_is_private": true
+  },
   "browser": {
     "base": "http://127.0.0.1:8895/",
     "layouts": [
