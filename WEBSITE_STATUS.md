@@ -13,7 +13,7 @@
 - 新网址为 `files/teaching/2026-fall-introduction-to-programming-vibe-coding-{i,ii}-recap.pdf`，私人原件采用 `Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_{I,II}_EN.pdf`。旧 20 页 Vibe Coding II instructions 从公开目录与 manifest 移除，其私人 `Slides_..._II_EN.pdf` 完整保留；没有修改原 PDF 或问卷评语。
 - session_materials 增加可选 recap_url，顺序为 Recap / 可选 Slides / Feedback，沿用本地 PDF 路径验证、无障碍名称、新分页与现有排版。两项新增测试先出现 15 个预期失败，实现后 12 个方法全部通过；原有 Slides 与旧 feedback 渲染测试继续通过。
 - 公开文件 333 → 334，manifest 285 → 286。原有公开文件仅首页改变、旧 slides 移除，331 份其他文件逐字节保持；两份 Feedback、所有 CV、新闻、论文、Research、其他五门课程、项目页、sitemap、CSS／JS 均保持。私人基线 CV／Teaching 共 16 份文件摘要不变。后续替换 recap 时保留完整原件、同步 manifest 与来源摘要，不将活动回顾当成课程评量或助教奖。
-- 本轮验收记录为 `preview/vibe-recaps-validation.json`，截图 `preview/vibe-recaps-390-dark.png` 与 `preview/vibe-recaps-1440-light.png`。320／390／768／1440px 深浅色八组 Chromium 模拟通过，无横向溢出、行首孤立分隔符或脚本错误；两组桌面／手机共八次真实 PDF 新分页、HTTP/MIME/SHA 校验，以及无 JS 的 Recap 新分页均通过。旧公开 slides 在本地为 HTTP 404。发布、独立复核与线上核对结果在完成后补记。
+- 本轮验收记录为 `preview/vibe-recaps-validation.json`，截图 `preview/vibe-recaps-390-dark.png` 与 `preview/vibe-recaps-1440-light.png`。320／390／768／1440px 深浅色八组 Chromium 模拟通过，无横向溢出、行首孤立分隔符或脚本错误；两组桌面／手机共八次真实 PDF 新分页、HTTP/MIME/SHA 校验，以及无 JS 的 Recap 新分页均通过。旧公开 slides 在本地与线上均 HTTP 404。独立只读复核无 Critical／Important／Minor 或保留事项，另独立运行 12 个测试与构建均通过。网页提交 020f2cc 与私人资料提交 f5178a7 已分别推送 master／main；Pages run 50203808294 build 19 秒、deploy 17 秒，均 success。匿名线上首页与四份 PDF 共五份均 HTTP 200、MIME 正确且字节等于本地；390px 深色与 1440px 浅色共八次真实 PDF 新分页／摘要校验、无 JS 的 Recap 新分页复测通过。两份私人 Recap 又经 GitHub blob 原字节核验后，才清理根目录两份完全重复的来源 PDF；私人归档与完整原件保留。上述浏览器检查属于 Chromium 模拟。
 
 ## Trinity / ICLR 2027 与 Vibe Coding II（2026-12-18）
 

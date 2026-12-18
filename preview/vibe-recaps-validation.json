@@ -170,5 +170,134 @@
   "screenshots": [
     "preview/vibe-recaps-390-dark.png",
     "preview/vibe-recaps-1440-light.png"
+  ],
+  "independentReview": {
+    "agent": "review_vibe_recaps",
+    "critical": [],
+    "important": [],
+    "minor": [],
+    "declinedToJudge": [],
+    "verdict": "Ready to merge",
+    "independentTests": 12,
+    "independentBuildCheck": true
+  },
+  "commits": {
+    "website": "020f2ccde188ca3c04569cf017e6e0f1e923ac09",
+    "privateArchive": "f5178a731281e4c75266396d8d8aa73789a530bb"
+  },
+  "pages": {
+    "runId": 50203808294,
+    "url": "https://github.com/wuqian-tang/wuqian-tang.github.io/actions/runs/50203808294",
+    "conclusion": "success",
+    "buildSeconds": 19,
+    "deploySeconds": 17
+  },
+  "browserLive": {
+    "base": "https://wqtang.com/",
+    "layouts": [
+      {
+        "width": 390,
+        "colorScheme": "dark",
+        "materialsOrder": true,
+        "sessionLabels": true,
+        "newTabAttributes": true,
+        "matchingTypography": true,
+        "boundSessionColons": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": true,
+        "scriptErrors": []
+      },
+      {
+        "width": 1440,
+        "colorScheme": "light",
+        "materialsOrder": true,
+        "sessionLabels": true,
+        "newTabAttributes": true,
+        "matchingTypography": true,
+        "boundSessionColons": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": true,
+        "scriptErrors": []
+      }
+    ],
+    "noJavaScriptRecapNewTab": true,
+    "noJavaScriptLinks": true,
+    "retiredSlidesStatus": 404,
+    "noJavaScriptClick": "Native forced click after visible bounds check bypasses Playwright no-JS animation stability wait."
+  },
+  "httpLive": {
+    "base": "https://wqtang.com/",
+    "files": [
+      {
+        "path": "index.html",
+        "url": "https://wqtang.com/",
+        "status": 200,
+        "mime": "text/html",
+        "sha256": "15c461543b3f54b07cbd54c67408416ccd24b27cba7293b1ed8cb79018c176dc",
+        "bytes": 179152
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "sha256": "211c581e5fc444a7157a8a99e5fb278487c51c4682343767c4c7154001ecf9c1",
+        "bytes": 61387,
+        "pages": 3
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "sha256": "97a542451cf638ca0f89ac19f3a26fb750a433bb8981c88857e9275003e82259",
+        "bytes": 42102,
+        "pages": 3
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-i-recap.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-i-recap.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "sha256": "51dc3e3c34fdbb1c445046b5512da2faed8334def50edb1bc314f6ba304638b2",
+        "bytes": 1753822,
+        "pages": 8
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-recap.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-recap.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "sha256": "0156c32b79791fb2b743ec1ad19cd2cb7d71268e2dc258b0da1b4c7b6864ba02",
+        "bytes": 3094147,
+        "pages": 11
+      }
+    ],
+    "retiredSlides": {
+      "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-slides.pdf",
+      "status": 404
+    }
+  },
+  "privateGitHubArchiveVerified": [
+    {
+      "path": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_I_EN.pdf",
+      "githubBlob": "30e8e4a87ec1dfc977174a8e327f58e70fadceba",
+      "sha256": "51dc3e3c34fdbb1c445046b5512da2faed8334def50edb1bc314f6ba304638b2",
+      "bytes": 1753822,
+      "verified": true
+    },
+    {
+      "path": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_EN.pdf",
+      "githubBlob": "2f60b26aec0e34e46eb36ed9d6f54f663e8ad305",
+      "sha256": "0156c32b79791fb2b743ec1ad19cd2cb7d71268e2dc258b0da1b4c7b6864ba02",
+      "bytes": 3094147,
+      "verified": true
+    }
+  ],
+  "removedVerifiedRootDuplicates": [
+    "Vibe_Coding_I_Recap.pdf",
+    "Vibe_Coding_II_Recap.pdf"
   ]
 }

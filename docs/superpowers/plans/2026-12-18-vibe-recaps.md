@@ -25,8 +25,8 @@
 **Files:** scripts/build.py, scripts/test_session_feedback.py, content/profile.json, content/public-assets.json, site/index.html, site/files/teaching/*-recap.pdf and retired *-ii-slides.pdf, README.md, WEBSITE_STATUS.md, preview/vibe-recaps-validation.json; private README.md and Teaching/.../Recap_*.pdf.
 **Interfaces:** optional session `recap_url` joins the existing local resource validation/rendering before Feedback; legacy slides_url continues working. Reuses course_session_materials(item), inline_group and existing typography.
 
-- [ ] Add tests for two Recap/Feedback pairs, accessible new-tab link order and title binding; test seven unsafe/missing values in each session and observe expected RED before code edits.
-- [ ] Implement the minimal Recap resource kind; archive and register both unchanged PDFs, remove the public old slides and update live session data. Run all unit methods, build/allowlist and scoped byte comparisons.
-- [ ] Verify 320/390/768/1440px light/dark, all four Recap/Feedback links and original hashes/new tabs, no-JS link access, no stranded separators/colons or overflow. Inspect screenshots, update documentation and commit both branches.
-- [ ] Fresh read-only whole-change review; resolve material findings, integrate into main/master and push both. Confirm Pages, live bytes and retired PDF HTTP404.
-- [ ] Remove only verified root duplicates, record live evidence and completed plan, push documentation and clean this task workspace. All unrelated untracked folders and notes stay intact.
+- [x] Add tests for two Recap/Feedback pairs, accessible new-tab link order and title binding; test seven unsafe/missing values in each session and observe expected RED before code edits.
+- [x] Implement the minimal Recap resource kind; archive and register both unchanged PDFs, remove the public old slides and update live session data. Run all unit methods, build/allowlist and scoped byte comparisons.
+- [x] Verify 320/390/768/1440px light/dark, all four Recap/Feedback links and original hashes/new tabs, no-JS link access, no stranded separators/colons or overflow. Inspect screenshots, update documentation and commit both branches.
+- [x] Fresh read-only whole-change review; resolve material findings, integrate into main/master and push both. Confirm Pages, live bytes and retired PDF HTTP404.
+- [x] Remove only verified root duplicates, record live evidence and completed plan, push documentation and clean this task workspace. All unrelated untracked folders and notes stay intact.
