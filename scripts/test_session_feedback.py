@@ -114,7 +114,7 @@ class SessionFeedbackTests(unittest.TestCase):
             with self.subTest(materials=materials), self.assertRaises(ValueError):
                 build.course(dict(self.course, session_materials=materials))
 
-    def test_two_recaps_render_before_matching_feedback_with_bound_titles(self):
+    def test_session_names_link_to_recaps_and_stay_with_matching_feedback(self):
         materials = copy.deepcopy(self.materials)
         materials[1].pop('slides_url')
         recaps = ['files/teaching/2026-fall-vibe-coding-i-recap.pdf',
@@ -122,24 +122,29 @@ class SessionFeedbackTests(unittest.TestCase):
         for session, path in zip(materials, recaps):
             (build.SITE / path).touch()
             session['recap_url'] = path
-        result = build.course(dict(self.course, session_materials=materials))
+        course = dict(self.course, session_materials=materials)
+        course.pop('website_url')
+        result = build.course(course)
         links = Anchors(result).links
         self.assertEqual([link['href'] for link in links],
-                         ['https://itp.wqtang.com/', recaps[0], self.path,
-                          recaps[1], self.second_feedback])
-        self.assertEqual(re.findall(r'>\[(Course Website|Recap|Feedback)\]</a>', result),
-                         ['Course Website', 'Recap', 'Feedback', 'Recap', 'Feedback'])
+                         [recaps[0], self.path, recaps[1], self.second_feedback])
+        self.assertEqual(re.findall(r'>\[([^]]+)\]</a>', result),
+                         ['Vibe Coding I', 'Feedback', 'Vibe Coding II', 'Feedback'])
         self.assertNotIn('[Slides]', result)
         for link in links:
             self.assertEqual(link['target'], '_blank')
             self.assertEqual(set(link['rel'].split()), {'noopener', 'noreferrer'})
         for index, session in enumerate(materials):
-            for link in links[1 + index * 2:3 + index * 2]:
+            self.assertEqual(links[index * 2]['title'], 'View activity recap')
+            for link in links[index * 2:2 + index * 2]:
                 self.assertIn(session['session'], link['aria-label'])
                 self.assertIn('Fall 2026', link['aria-label'])
             self.assertRegex(result, r'<span class="inline-flow-lead">'
-                             r'(?:<span[^>]*>.*?</span>)?' + session['session'] +
-                             r': <a[^>]*>\[Recap\]</a></span>')
+                             r'(?:<span[^>]*>.*?</span>)?<a[^>]*>\[' +
+                             session['session'] + r'\]</a> <a[^>]*>\[Feedback\]</a></span>')
+        # The first session is not preceded by a dot after removing Course Website.
+        self.assertTrue(build.course_session_materials(course).startswith(
+            '<span class="inline-flow-group"><span class="inline-flow-lead"><a'))
 
     def test_recaps_reject_unsafe_missing_and_empty_paths_in_either_session(self):
         for index in range(2):

@@ -227,9 +227,15 @@ def course_session_materials(item):
                 raise ValueError(f'Course session materials require existing local teaching PDFs: {item["title"]}')
             description = name + ' · ' + ', '.join(terms)
             label = kind + ' for ' + item['title'] + ' (' + description + ')'
-            links.append(f'<a class="course-website course-session-{kind.lower()}" href="{esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="{esc(label)}" title="{esc(description)}">[{kind}]</a>')
-        groups.append(inline_group(esc(name) + ': ' + links[0],
-                                   ' ' + ' '.join(links[1:]) if len(links) > 1 else '', separator='·'))
+            text = name if kind == 'Recap' else kind
+            tooltip = 'View activity recap' if kind == 'Recap' else description
+            links.append(f'<a class="course-website course-session-{kind.lower()}" href="{esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="{esc(label)}" title="{esc(tooltip)}">[{esc(text)}]</a>')
+        if 'recap_url' in session:
+            lead, rest = ' '.join(links), ''
+        else:
+            lead = esc(name) + ': ' + links[0]
+            rest = ' ' + ' '.join(links[1:]) if len(links) > 1 else ''
+        groups.append(inline_group(lead, rest, separator='·' if groups or item.get('website_url') else None))
     return ' '.join(groups)
 
 def course(item):

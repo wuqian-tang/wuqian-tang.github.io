@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-18",
+  "scope": "Approved compact activity links and removal of Course Website",
+  "tests": {
+    "methods": 12,
+    "expectedRedFailures": 1,
+    "green": true
+  },
+  "buildAndExactAllowlist": true,
+  "scoped": {
+    "profileOnlyCourseWebsiteRemoved": true,
+    "changedPublicFiles": [
+      "index.html"
+    ],
+    "unchangedPublicFiles": 333,
+    "allPdfBytesUnchanged": true,
+    "cssAndJsUnchanged": true
+  },
+  "browserLocal": {
+    "base": "http://127.0.0.1:8897/",
+    "layouts": [
+      {
+        "width": 320,
+        "colorScheme": "light",
+        "materialsOrder": true,
+        "sessionLabels": true,
+        "newTabAttributes": true,
+        "matchingTypography": true,
+        "sessionAndFeedbackSameLine": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 320,
+        "colorScheme": "dark",
+        "materialsOrder": true,
+        "sessionLabels": true,
+        "newTabAttributes": true,
+        "matchingTypography": true,
+        "sessionAndFeedbackSameLine": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 390,
+        "colorScheme": "light",
+        "materialsOrder": true,
+        "sessionLabels": true,
+        "newTabAttributes": true,
+        "matchingTypography": true,
+        "sessionAndFeedbackSameLine": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 390,
+        "colorScheme": "dark",
+        "materialsOrder": true,
+        "sessionLabels": true,
+        "newTabAttributes": true,
+        "matchingTypography": true,
+        "sessionAndFeedbackSameLine": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": true,
+        "scriptErrors": []
+      },
+      {
+        "width": 768,
+        "colorScheme": "light",
+        "materialsOrder": true,
+        "sessionLabels": true,
+        "newTabAttributes": true,
+        "matchingTypography": true,
+        "sessionAndFeedbackSameLine": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 768,
+        "colorScheme": "dark",
+        "materialsOrder": true,
+        "sessionLabels": true,
+        "newTabAttributes": true,
+        "matchingTypography": true,
+        "sessionAndFeedbackSameLine": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 1440,
+        "colorScheme": "light",
+        "materialsOrder": true,
+        "sessionLabels": true,
+        "newTabAttributes": true,
+        "matchingTypography": true,
+        "sessionAndFeedbackSameLine": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": true,
+        "scriptErrors": []
+      },
+      {
+        "width": 1440,
+        "colorScheme": "dark",
+        "materialsOrder": true,
+        "sessionLabels": true,
+        "newTabAttributes": true,
+        "matchingTypography": true,
+        "sessionAndFeedbackSameLine": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": false,
+        "scriptErrors": []
+      }
+    ],
+    "noJavaScriptRecapNewTab": true,
+    "noJavaScriptLinks": true,
+    "retiredSlidesStatus": 404,
+    "noJavaScriptClick": "Native forced click after visible bounds check bypasses Playwright no-JS animation stability wait."
+  },
+  "screenshots": [
+    "preview/compact-vibe-links-390-dark.png",
+    "preview/compact-vibe-links-1440-light.png"
+  ]
+}

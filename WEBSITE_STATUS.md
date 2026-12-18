@@ -7,7 +7,14 @@
 - 发布分支：`master`；GitHub Actions 只发布 `site/`。
 - 用户已授权上线、公开网页仓库和继续修改当前网站。原始个人资料仓库保持 private。
 
-## Vibe Coding 活动回顾（2026-12-18，最新）
+## 精简 Teaching 活动入口（2026-12-18，最新）
+
+- 按用户批准的完整方案，移除 Introduction to Programming 的 Course Website 入口，资源行改为 `[Vibe Coding I] [Feedback] · [Vibe Coding II] [Feedback]`。活动名称直接打开对应 Recap，悬停提示 View activity recap；Feedback 对应同一活动的完整三页问卷。四份 PDF 网址与字节均沿用，无新增或删除文件。
+- 两个活动各自的名称链接与 Feedback 在同一 nowrap lead 中，组间中点沿用既有 inline-flow，手机换行时隐藏行首中点。原有字号、颜色、新分页、完整无障碍名称与学期提示沿用；其他课程、所有 CV、新闻、论文、Research、CSS／JS 及 manifest 保持。
+- 调整现有 Recap 行为测试，先出现名称尚未作为链接的预期失败，再实现；12 个方法与构建／白名单检查通过。320／390／768／1440px 深浅色八组 Chromium 模拟通过，活动／问卷成组、无横向溢出或孤立中点，两组八次真实 PDF 新分页与原摘要核验、无 JS 活动链接均通过。公开目录仅首页改变，其余 333 份文件逐字节相同。
+- 验收记录 `preview/compact-vibe-links-validation.json`，截图 `preview/compact-vibe-links-{390-dark,1440-light}.png`。发布及线上核验结果完成后补记。
+
+## Vibe Coding 活动回顾（2026-12-18）
 
 - 按审核方案，将 Introduction to Programming 的公开资源行改为 `[Course Website] · Vibe Coding I: [Recap] [Feedback] · Vibe Coding II: [Recap] [Feedback]`。两份新 Recap 分别为 8／11 页，原始 PDF 字节不变；第一份活动日期 Nov. 30, 2026，第二份 Dec. 17, 2026。完整两份三页 Feedback 及稳定网址均保留。
 - 新网址为 `files/teaching/2026-fall-introduction-to-programming-vibe-coding-{i,ii}-recap.pdf`，私人原件采用 `Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_{I,II}_EN.pdf`。旧 20 页 Vibe Coding II instructions 从公开目录与 manifest 移除，其私人 `Slides_..._II_EN.pdf` 完整保留；没有修改原 PDF 或问卷评语。
