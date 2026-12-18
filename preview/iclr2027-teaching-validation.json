@@ -226,5 +226,13 @@
     "noJavaScriptPdfNewTab": true,
     "noJavaScriptCitation": true,
     "noJavaScriptClick": "Native forced click after visible bounds check bypasses the Playwright no-JS animation stability wait."
+  },
+  "independent_review": {
+    "ready_to_integrate": true,
+    "critical": 0,
+    "important": 0,
+    "minor": 0,
+    "declined_to_judge": [],
+    "independent_unit_suite_and_build": "passed"
   }
 }
