@@ -1,0 +1,9 @@
+# Approved merged Vibe Coding recaps
+
+The owner approved appending each full existing three-page questionnaire to its updated supplied recap (I: 9 pages, II: 11 pages). Final PDFs have 12/14 pages. Preserve every page, text, orientation and size; add Activity Recap and Student Feedback bookmarks (feedback starts on pages 10/12). Retain the existing two public recap URLs and both old feedback URLs. Archive new originals and combined versions separately; preserve old originals in a dated private Archive subdirectory.
+
+Display the course's resources in the existing teacher/department paragraph, without a separate resource paragraph: `Prof. Yu-Guang Chen · Department of Electrical Engineering · [Vibe Coding I Recap] · [Vibe Coding II Recap]`. Reuse fonts, link colors, new tabs, accessible labels, and inline-flow separators that disappear at line starts. The two links point to the merged PDFs and their tooltips explain included student feedback. Remove standalone Feedback entries and retain no Course Website entry.
+
+For session_materials, optional boolean feedback_included=true explicitly marks an already merged recap and requires recap_url without feedback_url or slides_url. Default legacy separate resources and validation remain supported. Session resources now follow other course resources in the teacher/department paragraph, with each resource group separated by a middle dot. No CSS/JS change is required.
+
+Scope: Teaching resources, the two recap PDF bytes/manifest entries, private source/combined/history archives, and maintenance records only. Preserve full Feedback originals and all CVs, News, Research, publications, other courses and other public assets. Both repository pushes and deployment are authorized. Remove the two root source duplicates only after durable private and live byte verification.

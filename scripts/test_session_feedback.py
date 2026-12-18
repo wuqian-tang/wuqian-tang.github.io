@@ -100,7 +100,7 @@ class SessionFeedbackTests(unittest.TestCase):
         self.assertIn('Slides', links[2]['aria-label'])
         self.assertIn('Vibe Coding II', links[3]['aria-label'])
         self.assertIn('Fall 2026', links[3]['aria-label'])
-        self.assertIn('course-materials', result)
+        self.assertNotIn('course-materials', result)
         self.assertNotIn('[Session Feedback]', result)
         # A colon and the first resource share the existing nowrap lead span.
         self.assertRegex(result, r'<span class="inline-flow-lead">(?:<span[^>]*>.*?</span>)?Vibe Coding II: <a[^>]*>\[Slides\]</a></span>')
@@ -142,9 +142,62 @@ class SessionFeedbackTests(unittest.TestCase):
             self.assertRegex(result, r'<span class="inline-flow-lead">'
                              r'(?:<span[^>]*>.*?</span>)?<a[^>]*>\[' +
                              session['session'] + r'\]</a> <a[^>]*>\[Feedback\]</a></span>')
-        # The first session is not preceded by a dot after removing Course Website.
-        self.assertTrue(build.course_session_materials(course).startswith(
-            '<span class="inline-flow-group"><span class="inline-flow-lead"><a'))
+        # Inline session resources follow the teacher/department, so start with a dot.
+        self.assertEqual(build.course_session_materials(course).count(
+            'class="inline-flow-separator"'), 2)
+
+    def test_combined_recaps_are_two_new_tab_links_in_teacher_department_paragraph(self):
+        course = copy.deepcopy(self.course)
+        course.pop('website_url')
+        course['session_materials'] = [
+            dict(session='Vibe Coding I', terms=['Fall 2026'],
+                 recap_url=self.path, feedback_included=True),
+            dict(session='Vibe Coding II', terms=['Fall 2026'],
+                 recap_url=self.second_feedback, feedback_included=True)]
+        try:
+            result = build.course(course)
+        except ValueError as error:
+            self.fail(f'Merged recaps must not require a separate Feedback URL: {error}')
+        links = Anchors(result).links
+        self.assertEqual([link['href'] for link in links], [self.path, self.second_feedback])
+        self.assertEqual(re.findall(r'>\[([^]]+)\]</a>', result),
+                         ['Vibe Coding I Recap', 'Vibe Coding II Recap'])
+        paragraphs = re.findall(r'<p class="course-instructors" data-inline-flow>(.*?)</p>', result)
+        self.assertEqual(len(paragraphs), 1)
+        self.assertEqual(Anchors(paragraphs[0]).links, links)
+        self.assertIn('Prof. Yu-Guang Chen', paragraphs[0])
+        self.assertIn('Department of Electrical Engineering', paragraphs[0])
+        self.assertEqual(paragraphs[0].count('class="inline-flow-separator"'), 3)
+        for index, link in enumerate(links):
+            self.assertEqual(link['target'], '_blank')
+            self.assertEqual(set(link['rel'].split()), {'noopener', 'noreferrer'})
+            self.assertIn(['Vibe Coding I', 'Vibe Coding II'][index], link['aria-label'])
+            self.assertIn('Fall 2026', link['aria-label'])
+            self.assertIn('student feedback', link['aria-label'])
+            self.assertIn('student feedback', link['title'])
+
+    def test_combined_recaps_reject_invalid_flags_and_conflicting_resources(self):
+        for index in range(2):
+            for flag in [None, 0, 1, 'true', [], {}]:
+                materials = copy.deepcopy(self.materials)
+                materials[index]['feedback_included'] = flag
+                with self.subTest(session=index, flag=flag), self.assertRaises(ValueError):
+                    build.course(dict(self.course, session_materials=materials))
+            for changes in [dict(feedback_included=True),
+                            dict(feedback_included=True, recap_url=self.path),
+                            dict(feedback_included=True, recap_url=self.path, slides_url=self.slides)]:
+                materials = copy.deepcopy(self.materials)
+                materials[index].update(changes)
+                with self.subTest(session=index, changes=changes), self.assertRaises(ValueError):
+                    build.course(dict(self.course, session_materials=materials))
+            for url in [None, '', 'https://example.com/private.pdf', '../private.pdf',
+                        'files/teaching/../private.pdf', 'files/teaching/missing.pdf',
+                        'files/teaching/report.jpg']:
+                materials = copy.deepcopy(self.materials)
+                materials[index] = dict(session=materials[index]['session'], terms=['Fall 2026'],
+                                        feedback_included=True, recap_url=url)
+                with self.subTest(session=index, url=url), self.assertRaises(ValueError):
+                    build.course(dict(self.course, session_materials=materials))
 
     def test_recaps_reject_unsafe_missing_and_empty_paths_in_either_session(self):
         for index in range(2):

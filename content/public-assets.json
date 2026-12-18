@@ -1958,26 +1958,50 @@
   },
   {
     "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-i-recap.pdf",
-    "sha256": "51dc3e3c34fdbb1c445046b5512da2faed8334def50edb1bc314f6ba304638b2",
-    "source": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_I_EN.pdf",
-    "bytes": 1753822,
-    "pages": 8,
+    "sha256": "fcb71bf841f7ee35d8653500295700cce1c4d4c9103c6d55cace1ba0758c7271",
+    "source": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_with_Feedback_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_I_ZH_EN.pdf",
+    "bytes": 2101155,
+    "pages": 12,
     "course_code": "11510EE231001",
     "term": "Fall 2026",
     "session": "Vibe Coding I",
     "verified_on": "2026-12-18",
-    "encoding": "Original PDF bytes retained, all pages; no extraction, redaction or re-export"
+    "encoding": "Native PDF page concatenation: complete updated recap followed by the full original three-page questionnaire. Original page sizes, rotation, text, links and rendered pixels verified; section bookmarks added.",
+    "components": [
+      {
+        "source": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_I_EN.pdf",
+        "sha256": "3c0de18f8c33b83822aa2fe5140f1ce37a645cd2e903f426f64ee007e9eef7f6",
+        "pages": 9
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+        "sha256": "211c581e5fc444a7157a8a99e5fb278487c51c4682343767c4c7154001ecf9c1",
+        "pages": 3
+      }
+    ]
   },
   {
     "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-recap.pdf",
-    "sha256": "0156c32b79791fb2b743ec1ad19cd2cb7d71268e2dc258b0da1b4c7b6864ba02",
-    "source": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_EN.pdf",
-    "bytes": 3094147,
-    "pages": 11,
+    "sha256": "dc6121b59ff1a89a100c37de07bdf048ea692d26fc66a8d621dbfa8118b757bb",
+    "source": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_with_Feedback_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_ZH_EN.pdf",
+    "bytes": 3164038,
+    "pages": 14,
     "course_code": "11510EE231001",
     "term": "Fall 2026",
     "session": "Vibe Coding II",
     "verified_on": "2026-12-18",
-    "encoding": "Original PDF bytes retained, all pages; no extraction, redaction or re-export"
+    "encoding": "Native PDF page concatenation: complete updated recap followed by the full original three-page questionnaire. Original page sizes, rotation, text, links and rendered pixels verified; section bookmarks added.",
+    "components": [
+      {
+        "source": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_EN.pdf",
+        "sha256": "f214929ff52e000ed264996855fe0571a5e2c7a8e566ef91683287fd13955e0e",
+        "pages": 11
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
+        "sha256": "97a542451cf638ca0f89ac19f3a26fb750a433bb8981c88857e9275003e82259",
+        "pages": 3
+      }
+    ]
   }
 ]

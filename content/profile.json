@@ -858,16 +858,16 @@
           "terms": [
             "Fall 2026"
           ],
-          "feedback_url": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
-          "recap_url": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-i-recap.pdf"
+          "recap_url": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-i-recap.pdf",
+          "feedback_included": true
         },
         {
           "session": "Vibe Coding II",
           "terms": [
             "Fall 2026"
           ],
-          "feedback_url": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
-          "recap_url": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-recap.pdf"
+          "recap_url": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-recap.pdf",
+          "feedback_included": true
         }
       ]
     },

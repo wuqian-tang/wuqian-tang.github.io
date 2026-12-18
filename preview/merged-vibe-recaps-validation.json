@@ -1,0 +1,655 @@
+{
+  "date": "2026-12-18",
+  "scope": "Approved complete recap/feedback merge with inline links separated by middle dots",
+  "unitTests": {
+    "methods": 14,
+    "expectedRedFailures": 21,
+    "green": true
+  },
+  "buildAndExactAllowlist": true,
+  "mergedPdfs": [
+    {
+      "session": "Vibe Coding I",
+      "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-i-recap.pdf",
+      "privateRaw": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_I_EN.pdf",
+      "privatePrevious": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Archive/2026-12-18_Before_Recap_Update/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_I_EN.pdf",
+      "privateMerged": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_with_Feedback_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_I_ZH_EN.pdf",
+      "sha256": "fcb71bf841f7ee35d8653500295700cce1c4d4c9103c6d55cace1ba0758c7271",
+      "pages": 12,
+      "bytes": 2101155,
+      "toc": [
+        [
+          1,
+          "Activity Recap",
+          1
+        ],
+        [
+          2,
+          "Slide 1",
+          1
+        ],
+        [
+          2,
+          "Slide 2: How an AI agent works on code",
+          2
+        ],
+        [
+          2,
+          "Slide 3: How many digits can you compute in two seconds?",
+          3
+        ],
+        [
+          2,
+          "Slide 4: 35 teams made 401 competition submissions",
+          4
+        ],
+        [
+          2,
+          "Slide 5: Which AI tools did teams use?",
+          5
+        ],
+        [
+          2,
+          "Slide 6: The winning team passed 100 million digits",
+          6
+        ],
+        [
+          2,
+          "Slide 7: Root Race winners",
+          7
+        ],
+        [
+          2,
+          "Slide 8",
+          8
+        ],
+        [
+          2,
+          "Slide 9",
+          9
+        ],
+        [
+          1,
+          "Student Feedback",
+          10
+        ]
+      ],
+      "pageChecks": [
+        {
+          "page": 1,
+          "source": "Recap",
+          "sourcePage": 1,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "adb3167b685e6616f06eccbce4160847b4070367046a349df3dc47d597767a43",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 2,
+          "source": "Recap",
+          "sourcePage": 2,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "e29a570ee934b2587e4b9eba496a212d6fd151aae1c8f1ed019c12b5139c493c",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 3,
+          "source": "Recap",
+          "sourcePage": 3,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "ee62c09d26457338dcfeb941042c81c8246ded116f6e2d7c3436c1b7c4b80078",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 4,
+          "source": "Recap",
+          "sourcePage": 4,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "444bcff6ad5dfd35976ad6c40d040e4faafbbc2d0e66eb92b57556b13553b4fc",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 5,
+          "source": "Recap",
+          "sourcePage": 5,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "3698cc7736083884c698fb4895f35bf39a4b0e03a9702f1aa100784567424516",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 6,
+          "source": "Recap",
+          "sourcePage": 6,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "9882c1e096a26e5211ca822ab4330e4476cf15c80fddeb7d80ff0a7e44d01d6a",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 7,
+          "source": "Recap",
+          "sourcePage": 7,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "9cc595484284aaa006151479173cff464a76d2fec064b754c6057db5350febee",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 8,
+          "source": "Recap",
+          "sourcePage": 8,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "a788454b8acbdf689bc057f472f00769b72ce6e8d57ab9a6393f97e7a8bfae09",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 9,
+          "source": "Recap",
+          "sourcePage": 9,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "4ad3c44bd9458cc70d81b736dda3302dff7c9673d15415eadbde0a9d6d572b9f",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 10,
+          "source": "Student Feedback",
+          "sourcePage": 1,
+          "size": [
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "pixelSha256": "1bb5b754d972774b61a223ce8b4be2751611a955f6e72dd40baaadf4a01a7413",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 11,
+          "source": "Student Feedback",
+          "sourcePage": 2,
+          "size": [
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "pixelSha256": "0ff39756f593289a7c5a7ed55e5a1524adbf75c00ec45524c64244bbaca4aca3",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 12,
+          "source": "Student Feedback",
+          "sourcePage": 3,
+          "size": [
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "pixelSha256": "6bf51cd9a94fba3992979649f3168921d2ca625da54b4c4a576631d685e9349d",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        }
+      ]
+    },
+    {
+      "session": "Vibe Coding II",
+      "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-recap.pdf",
+      "privateRaw": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_EN.pdf",
+      "privatePrevious": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Archive/2026-12-18_Before_Recap_Update/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_EN.pdf",
+      "privateMerged": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_with_Feedback_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_ZH_EN.pdf",
+      "sha256": "dc6121b59ff1a89a100c37de07bdf048ea692d26fc66a8d621dbfa8118b757bb",
+      "pages": 14,
+      "bytes": 3164038,
+      "toc": [
+        [
+          1,
+          "Activity Recap",
+          1
+        ],
+        [
+          2,
+          "Slide 1",
+          1
+        ],
+        [
+          2,
+          "Slide 2: 28 teams shared one map",
+          2
+        ],
+        [
+          2,
+          "Slide 3: How robots claim territory",
+          3
+        ],
+        [
+          2,
+          "Slide 4: Teams submitted 365 strategies and revisions",
+          4
+        ],
+        [
+          2,
+          "Slide 5",
+          5
+        ],
+        [
+          2,
+          "Slide 6: Team 012 rose from 17th to first in 100 turns",
+          6
+        ],
+        [
+          2,
+          "Slide 7: Students shared their vibe coding experiences",
+          7
+        ],
+        [
+          2,
+          "Slide 8: Which AI tools did teams use?",
+          8
+        ],
+        [
+          2,
+          "Slide 9: Honorable mentions",
+          9
+        ],
+        [
+          2,
+          "Slide 10: The top three teams",
+          10
+        ],
+        [
+          2,
+          "Slide 11",
+          11
+        ],
+        [
+          1,
+          "Student Feedback",
+          12
+        ]
+      ],
+      "pageChecks": [
+        {
+          "page": 1,
+          "source": "Recap",
+          "sourcePage": 1,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "3161526d1e043eb1b70964bc1a8423c175b440d4704d3adcbedfffd8fb20ca29",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 2,
+          "source": "Recap",
+          "sourcePage": 2,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "ff5ef67667f9f42e3d612369a044a58f29a317e2d80ac6c4f64056af0f9536aa",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 3,
+          "source": "Recap",
+          "sourcePage": 3,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "c4c9d14f214a6bfd86b6a87150791e0e8f76897836beca6f6f1d3dc73db45bcc",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 4,
+          "source": "Recap",
+          "sourcePage": 4,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "acfdc9445f3f933d47b376d66491a91bba19be7d28fa0d237c07b6aff9cfdfd1",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 5,
+          "source": "Recap",
+          "sourcePage": 5,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "27a02bbbd2ba24056775738cc0bdc50e1cd74f02088834281a687b3e45057292",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 6,
+          "source": "Recap",
+          "sourcePage": 6,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "f425901430b29137a31f35240bb1d0676109a1aae195d64f83d78870c3d7e3c6",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 7,
+          "source": "Recap",
+          "sourcePage": 7,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "59eb2aca7af7d054bd2b4ac99a06d06b3bebdb654620ffd1a539bdc121b25aaf",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 8,
+          "source": "Recap",
+          "sourcePage": 8,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "7d2c2f802282f713d61a9e399735ae42dacabd0dfe6c1cd9a379bd29f8d9aa48",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 9,
+          "source": "Recap",
+          "sourcePage": 9,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "08157d8067e1cdf546951c40683405359b92df75561ac17a061f79454684ee91",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 10,
+          "source": "Recap",
+          "sourcePage": 10,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "ef9b63769dd7ef3e2687164534a2feed9fc2c8ba71732df26df2eaf24cdeaa6d",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 11,
+          "source": "Recap",
+          "sourcePage": 11,
+          "size": [
+            960.0,
+            540.0
+          ],
+          "pixelSha256": "25a3840a4bfbc50d077b9786dd5f9f4197ca3041045197473c747bd0122ed914",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 12,
+          "source": "Student Feedback",
+          "sourcePage": 1,
+          "size": [
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "pixelSha256": "bfb97bd17788f9a09d3d4aee3d5cd4030ea5e1918c393357621a5ad5891c6b1c",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 13,
+          "source": "Student Feedback",
+          "sourcePage": 2,
+          "size": [
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "pixelSha256": "366e3fb5150658e3dd43f6b83de3f1f4d14f1857a9a237bcdcae6f6f58517845",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        },
+        {
+          "page": 14,
+          "source": "Student Feedback",
+          "sourcePage": 3,
+          "size": [
+            595.2755737304688,
+            841.8897705078125
+          ],
+          "pixelSha256": "a8df9ff9a73d6a4a0e9cb7072b887e15cbd47825ee6cc99b287a6894d167c306",
+          "textEqual": true,
+          "renderEqual": true,
+          "rotationEqual": true
+        }
+      ]
+    }
+  ],
+  "scoped": {
+    "publicFiles": 334,
+    "manifestEntries": 286,
+    "changedPublicFiles": [
+      "site/files/teaching/2026-fall-introduction-to-programming-vibe-coding-i-recap.pdf",
+      "site/files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-recap.pdf",
+      "site/index.html"
+    ],
+    "unchangedPublicFiles": 331,
+    "manifestChanges": [
+      "files/teaching/2026-fall-introduction-to-programming-vibe-coding-i-recap.pdf",
+      "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-recap.pdf"
+    ],
+    "privateRawChanges": [
+      "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_EN.pdf",
+      "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_I_EN.pdf"
+    ],
+    "oldPrivateRawCopiesByteIdentical": true,
+    "newRawCopiesByteIdentical": true,
+    "mergedPrivateCopiesByteIdentical": true,
+    "allOtherPrivateCvAndTeachingFilesUnchanged": true,
+    "otherFiveCoursesByteIdentical": true,
+    "profileOnlyApprovedTwoSessionChanges": true
+  },
+  "browserLocal": {
+    "base": "http://127.0.0.1:8898/",
+    "layouts": [
+      {
+        "width": 320,
+        "colorScheme": "light",
+        "onlyTwoRecapLinks": true,
+        "teacherDepartmentAndResourcesOneParagraph": true,
+        "threeMiddleDotsInMarkup": true,
+        "matchingStudentEvaluationTypography": true,
+        "sessionLabelsAndIncludedFeedbackTooltip": true,
+        "newTabAttributes": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 320,
+        "colorScheme": "dark",
+        "onlyTwoRecapLinks": true,
+        "teacherDepartmentAndResourcesOneParagraph": true,
+        "threeMiddleDotsInMarkup": true,
+        "matchingStudentEvaluationTypography": true,
+        "sessionLabelsAndIncludedFeedbackTooltip": true,
+        "newTabAttributes": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 390,
+        "colorScheme": "light",
+        "onlyTwoRecapLinks": true,
+        "teacherDepartmentAndResourcesOneParagraph": true,
+        "threeMiddleDotsInMarkup": true,
+        "matchingStudentEvaluationTypography": true,
+        "sessionLabelsAndIncludedFeedbackTooltip": true,
+        "newTabAttributes": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 390,
+        "colorScheme": "dark",
+        "onlyTwoRecapLinks": true,
+        "teacherDepartmentAndResourcesOneParagraph": true,
+        "threeMiddleDotsInMarkup": true,
+        "matchingStudentEvaluationTypography": true,
+        "sessionLabelsAndIncludedFeedbackTooltip": true,
+        "newTabAttributes": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": true,
+        "scriptErrors": []
+      },
+      {
+        "width": 768,
+        "colorScheme": "light",
+        "onlyTwoRecapLinks": true,
+        "teacherDepartmentAndResourcesOneParagraph": true,
+        "threeMiddleDotsInMarkup": true,
+        "matchingStudentEvaluationTypography": true,
+        "sessionLabelsAndIncludedFeedbackTooltip": true,
+        "newTabAttributes": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 768,
+        "colorScheme": "dark",
+        "onlyTwoRecapLinks": true,
+        "teacherDepartmentAndResourcesOneParagraph": true,
+        "threeMiddleDotsInMarkup": true,
+        "matchingStudentEvaluationTypography": true,
+        "sessionLabelsAndIncludedFeedbackTooltip": true,
+        "newTabAttributes": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": false,
+        "scriptErrors": []
+      },
+      {
+        "width": 1440,
+        "colorScheme": "light",
+        "onlyTwoRecapLinks": true,
+        "teacherDepartmentAndResourcesOneParagraph": true,
+        "threeMiddleDotsInMarkup": true,
+        "matchingStudentEvaluationTypography": true,
+        "sessionLabelsAndIncludedFeedbackTooltip": true,
+        "newTabAttributes": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": true,
+        "scriptErrors": []
+      },
+      {
+        "width": 1440,
+        "colorScheme": "dark",
+        "onlyTwoRecapLinks": true,
+        "teacherDepartmentAndResourcesOneParagraph": true,
+        "threeMiddleDotsInMarkup": true,
+        "matchingStudentEvaluationTypography": true,
+        "sessionLabelsAndIncludedFeedbackTooltip": true,
+        "newTabAttributes": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": false,
+        "scriptErrors": []
+      }
+    ],
+    "reversibleResizeWidths": [
+      320,
+      390,
+      768,
+      1440,
+      768,
+      390,
+      320
+    ],
+    "noJavaScriptRecapNewTab": true,
+    "noJavaScriptOnlyTwoRecapLinks": true,
+    "noJavaScriptClick": "Native forced click after visible bounds check bypasses Playwright no-JS animation stability wait."
+  },
+  "screenshots": [
+    "preview/merged-vibe-recaps-390-dark.png",
+    "preview/merged-vibe-recaps-1440-light.png"
+  ]
+}

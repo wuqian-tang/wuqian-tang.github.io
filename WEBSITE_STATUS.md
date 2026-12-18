@@ -7,7 +7,15 @@
 - 发布分支：`master`；GitHub Actions 只发布 `site/`。
 - 用户已授权上线、公开网页仓库和继续修改当前网站。原始个人资料仓库保持 private。
 
-## 精简 Teaching 活动入口（2026-12-18，最新）
+## 合并 Recap 与完整 Feedback（2026-12-18，最新）
+
+- 用户已批准新版合并方案，并补充两个链接之间也加中点。Introduction to Programming 改为与其他课程相同的教师／系所段落：`Prof. Yu-Guang Chen · Department of Electrical Engineering · [Vibe Coding I Recap] · [Vibe Coding II Recap]`。取消独立资源行和单独 Feedback 入口；两个中点均沿用行首隐藏规则，新分页与原字号／颜色保留，无 CSS／JS 修改。
+- 新版原件 I 为 9 页，II 为 11 页；分别附上对应完整三页问卷，公开合并版共 12／14 页。原横版与 A4 竖版尺寸、旋转、文字和全部评语保留，26 页逐页文字及渲染像素均与来源一致；没有栅格化或拉伸。新增 Activity Recap／Student Feedback 两级入口，原 Slide 书签嵌套保留；完整问卷分别从第 10／12 页开始。
+- 两个公开 recap 网址保持，仅更换 PDF 字节和 manifest 中的两条来源记录；旧两份 standalone feedback 文件与网址原字节保留。私人 Teaching 目录保存新原件、`Recap_with_Feedback_..._ZH_EN.pdf` 合并版和完整原问卷；旧 8／11 页原件转存 `Archive/2026-12-18_Before_Recap_Update/`，摘要相同。原 20 页 instructions 沿用私人归档。
+- session_materials 增加明确的布尔字段 feedback_included=true，必须提供 recap_url，且不可另提供 feedback_url／slides_url；默认旧分开资源与 session_feedback 行为仍受测试保护。14 个测试方法先出现 21 个预期失败，实现后全部通过，构建／精确白名单通过。公开目录仍 334 份、manifest 286 条；仅首页与两个 recap PDF 改变，331 份其他公开文件、CV、Research、论文、News、其他五门课、CSS／JS 均保持。
+- 本轮验证见 `preview/merged-vibe-recaps-validation.json`；截图为 `preview/merged-vibe-recaps-{390-dark,1440-light}.png`。320／390／768／1440px 深浅色八组 Chromium 模拟通过，桌面两链接与教师／系所同行，手机自然换行；字号、字重、颜色与既有 Student Evaluations 相同，三处中点只有在同行时显示。两组共四次真实 PDF 新分页／HTTP/MIME/SHA 核验、七次连续调整窗口宽度及无 JS 的合并版新分页通过，无溢出或脚本错误。已查看手机／桌面截图和合并边界的问卷页。独立复核与线上发布结果在完成后补记。
+
+## 精简 Teaching 活动入口（2026-12-18）
 
 - 按用户批准的完整方案，移除 Introduction to Programming 的 Course Website 入口，资源行改为 `[Vibe Coding I] [Feedback] · [Vibe Coding II] [Feedback]`。活动名称直接打开对应 Recap，悬停提示 View activity recap；Feedback 对应同一活动的完整三页问卷。四份 PDF 网址与字节均沿用，无新增或删除文件。
 - 两个活动各自的名称链接与 Feedback 在同一 nowrap lead 中，组间中点沿用既有 inline-flow，手机换行时隐藏行首中点。原有字号、颜色、新分页、完整无障碍名称与学期提示沿用；其他课程、所有 CV、新闻、论文、Research、CSS／JS 及 manifest 保持。
