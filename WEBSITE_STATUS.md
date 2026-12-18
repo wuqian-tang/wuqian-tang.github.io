@@ -12,7 +12,7 @@
 - 按用户批准的完整方案，移除 Introduction to Programming 的 Course Website 入口，资源行改为 `[Vibe Coding I] [Feedback] · [Vibe Coding II] [Feedback]`。活动名称直接打开对应 Recap，悬停提示 View activity recap；Feedback 对应同一活动的完整三页问卷。四份 PDF 网址与字节均沿用，无新增或删除文件。
 - 两个活动各自的名称链接与 Feedback 在同一 nowrap lead 中，组间中点沿用既有 inline-flow，手机换行时隐藏行首中点。原有字号、颜色、新分页、完整无障碍名称与学期提示沿用；其他课程、所有 CV、新闻、论文、Research、CSS／JS 及 manifest 保持。
 - 调整现有 Recap 行为测试，先出现名称尚未作为链接的预期失败，再实现；12 个方法与构建／白名单检查通过。320／390／768／1440px 深浅色八组 Chromium 模拟通过，活动／问卷成组、无横向溢出或孤立中点，两组八次真实 PDF 新分页与原摘要核验、无 JS 活动链接均通过。公开目录仅首页改变，其余 333 份文件逐字节相同。
-- 验收记录 `preview/compact-vibe-links-validation.json`，截图 `preview/compact-vibe-links-{390-dark,1440-light}.png`。发布及线上核验结果完成后补记。
+- 验收记录 `preview/compact-vibe-links-validation.json`，截图 `preview/compact-vibe-links-{390-dark,1440-light}.png`。网页提交 09f8fd1 已推送 master，Pages run 50231902482 构建与部署 success；正式首页与四份 PDF 均 HTTP 200、MIME 正确且逐字节等于本地。线上 390px 深色／1440px 浅色复测通过，包括八次 PDF 真实新分页／摘要核验、活动与 Feedback 同行、无行首中点或溢出，以及无 JS 的活动链接。
 
 ## Vibe Coding 活动回顾（2026-12-18）
 

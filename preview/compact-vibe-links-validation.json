@@ -132,5 +132,99 @@
   "screenshots": [
     "preview/compact-vibe-links-390-dark.png",
     "preview/compact-vibe-links-1440-light.png"
-  ]
+  ],
+  "websiteCommit": "09f8fd13e86f37a0d91eabce77b40c4feb47b62a",
+  "pages": {
+    "runId": 50231902482,
+    "conclusion": "success",
+    "url": "https://github.com/wuqian-tang/wuqian-tang.github.io/actions/runs/50231902482"
+  },
+  "httpLive": {
+    "base": "https://wqtang.com/",
+    "files": [
+      {
+        "path": "index.html",
+        "url": "https://wqtang.com/",
+        "status": 200,
+        "mime": "text/html",
+        "sha256": "86f10ebb89d8157ab16defa48b76e8ee1273f4b3c343fb47c49e9b998ad26887",
+        "bytes": 178746
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "sha256": "211c581e5fc444a7157a8a99e5fb278487c51c4682343767c4c7154001ecf9c1",
+        "bytes": 61387,
+        "pages": 3
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "sha256": "97a542451cf638ca0f89ac19f3a26fb750a433bb8981c88857e9275003e82259",
+        "bytes": 42102,
+        "pages": 3
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-i-recap.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-i-recap.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "sha256": "51dc3e3c34fdbb1c445046b5512da2faed8334def50edb1bc314f6ba304638b2",
+        "bytes": 1753822,
+        "pages": 8
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-recap.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-recap.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "sha256": "0156c32b79791fb2b743ec1ad19cd2cb7d71268e2dc258b0da1b4c7b6864ba02",
+        "bytes": 3094147,
+        "pages": 11
+      }
+    ],
+    "retiredSlides": {
+      "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-slides.pdf",
+      "status": 404
+    }
+  },
+  "browserLive": {
+    "base": "https://wqtang.com/",
+    "layouts": [
+      {
+        "width": 390,
+        "colorScheme": "dark",
+        "materialsOrder": true,
+        "sessionLabels": true,
+        "newTabAttributes": true,
+        "matchingTypography": true,
+        "sessionAndFeedbackSameLine": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": true,
+        "scriptErrors": []
+      },
+      {
+        "width": 1440,
+        "colorScheme": "light",
+        "materialsOrder": true,
+        "sessionLabels": true,
+        "newTabAttributes": true,
+        "matchingTypography": true,
+        "sessionAndFeedbackSameLine": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": true,
+        "scriptErrors": []
+      }
+    ],
+    "noJavaScriptRecapNewTab": true,
+    "noJavaScriptLinks": true,
+    "retiredSlidesStatus": 404,
+    "noJavaScriptClick": "Native forced click after visible bounds check bypasses Playwright no-JS animation stability wait."
+  }
 }
