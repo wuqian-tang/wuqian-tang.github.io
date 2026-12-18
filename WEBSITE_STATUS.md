@@ -13,7 +13,7 @@
 - 新版原件 I 为 9 页，II 为 11 页；分别附上对应完整三页问卷，公开合并版共 12／14 页。原横版与 A4 竖版尺寸、旋转、文字和全部评语保留，26 页逐页文字及渲染像素均与来源一致；没有栅格化或拉伸。新增 Activity Recap／Student Feedback 两级入口，原 Slide 书签嵌套保留；完整问卷分别从第 10／12 页开始。
 - 两个公开 recap 网址保持，仅更换 PDF 字节和 manifest 中的两条来源记录；旧两份 standalone feedback 文件与网址原字节保留。私人 Teaching 目录保存新原件、`Recap_with_Feedback_..._ZH_EN.pdf` 合并版和完整原问卷；旧 8／11 页原件转存 `Archive/2026-12-18_Before_Recap_Update/`，摘要相同。原 20 页 instructions 沿用私人归档。
 - session_materials 增加明确的布尔字段 feedback_included=true，必须提供 recap_url，且不可另提供 feedback_url／slides_url；默认旧分开资源与 session_feedback 行为仍受测试保护。14 个测试方法先出现 21 个预期失败，实现后全部通过，构建／精确白名单通过。公开目录仍 334 份、manifest 286 条；仅首页与两个 recap PDF 改变，331 份其他公开文件、CV、Research、论文、News、其他五门课、CSS／JS 均保持。
-- 本轮验证见 `preview/merged-vibe-recaps-validation.json`；截图为 `preview/merged-vibe-recaps-{390-dark,1440-light}.png`。320／390／768／1440px 深浅色八组 Chromium 模拟通过，桌面两链接与教师／系所同行，手机自然换行；字号、字重、颜色与既有 Student Evaluations 相同，三处中点只有在同行时显示。两组共四次真实 PDF 新分页／HTTP/MIME/SHA 核验、七次连续调整窗口宽度及无 JS 的合并版新分页通过，无溢出或脚本错误。已查看手机／桌面截图和合并边界的问卷页。独立复核与线上发布结果在完成后补记。
+- 本轮验证见 `preview/merged-vibe-recaps-validation.json`；截图为 `preview/merged-vibe-recaps-{390-dark,1440-light}.png`。320／390／768／1440px 深浅色八组 Chromium 模拟通过，桌面两链接与教师／系所同行，手机自然换行；字号、字重、颜色与既有 Student Evaluations 相同，三处中点只有在同行时显示。两组共四次真实 PDF 新分页／HTTP/MIME/SHA 核验、七次连续调整窗口宽度及无 JS 的合并版新分页通过，无溢出或脚本错误。已查看手机／桌面截图和合并边界的问卷页。独立只读复核无 Critical／Important／Minor 或保留事项；另独立运行 14 个测试、build/allowlist，并比对 26 页全部渲染／文字／尺寸及书签，均通过。网页提交 31d3dff 与私人资料提交 ae2286f 已分别推送 master／main，Pages run 50236775083 build／deploy success。匿名线上首页、两份合并版与两份旧问卷共五份均 HTTP 200、MIME 正确且等于本地字节；合并版 12／14 页及书签核对正确，旧问卷摘要不变。线上 390px 深色／1440px 浅色、四次 PDF 新分页／SHA 核验、七次调整宽度与无 JS 的合并版入口复测通过。GitHub blob 核验六份私人新原件／合并版／历史原件字节后，才清理根目录两份完全重复的新版来源；全部私人归档保留。上述浏览器检查属于 Chromium 模拟。
 
 ## 精简 Teaching 活动入口（2026-12-18）
 

@@ -651,5 +651,295 @@
   "screenshots": [
     "preview/merged-vibe-recaps-390-dark.png",
     "preview/merged-vibe-recaps-1440-light.png"
+  ],
+  "independentReview": {
+    "agent": "review_merged_vibe_recaps",
+    "critical": [],
+    "important": [],
+    "minor": [],
+    "declinedToJudge": [],
+    "verdict": "Ready to merge",
+    "independentTests": 14,
+    "independentBuildCheck": true,
+    "independentPageComparisons": 26
+  },
+  "commits": {
+    "website": "31d3dff3cc2836e3c577607d10f7ed936461a63d",
+    "privateArchive": "ae2286fa2d56c1f81fec719e47433590324c7b8b"
+  },
+  "pages": {
+    "runId": 50236775083,
+    "url": "https://github.com/wuqian-tang/wuqian-tang.github.io/actions/runs/50236775083",
+    "conclusion": "success"
+  },
+  "httpLive": {
+    "base": "https://wqtang.com/",
+    "files": [
+      {
+        "path": "index.html",
+        "url": "https://wqtang.com/",
+        "status": 200,
+        "mime": "text/html",
+        "sha256": "5ec50ca95042006c8a2c12a704b6b461bbfd8ded93a5622c0c39148ad5172736",
+        "bytes": 178314
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-feedback.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "sha256": "211c581e5fc444a7157a8a99e5fb278487c51c4682343767c4c7154001ecf9c1",
+        "bytes": 61387,
+        "pages": 3
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-feedback.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "sha256": "97a542451cf638ca0f89ac19f3a26fb750a433bb8981c88857e9275003e82259",
+        "bytes": 42102,
+        "pages": 3
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-i-recap.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-i-recap.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "sha256": "fcb71bf841f7ee35d8653500295700cce1c4d4c9103c6d55cace1ba0758c7271",
+        "bytes": 2101155,
+        "pages": 12,
+        "toc": [
+          [
+            1,
+            "Activity Recap",
+            1
+          ],
+          [
+            2,
+            "Slide 1",
+            1
+          ],
+          [
+            2,
+            "Slide 2: How an AI agent works on code",
+            2
+          ],
+          [
+            2,
+            "Slide 3: How many digits can you compute in two seconds?",
+            3
+          ],
+          [
+            2,
+            "Slide 4: 35 teams made 401 competition submissions",
+            4
+          ],
+          [
+            2,
+            "Slide 5: Which AI tools did teams use?",
+            5
+          ],
+          [
+            2,
+            "Slide 6: The winning team passed 100 million digits",
+            6
+          ],
+          [
+            2,
+            "Slide 7: Root Race winners",
+            7
+          ],
+          [
+            2,
+            "Slide 8",
+            8
+          ],
+          [
+            2,
+            "Slide 9",
+            9
+          ],
+          [
+            1,
+            "Student Feedback",
+            10
+          ]
+        ]
+      },
+      {
+        "path": "files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-recap.pdf",
+        "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-recap.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "sha256": "dc6121b59ff1a89a100c37de07bdf048ea692d26fc66a8d621dbfa8118b757bb",
+        "bytes": 3164038,
+        "pages": 14,
+        "toc": [
+          [
+            1,
+            "Activity Recap",
+            1
+          ],
+          [
+            2,
+            "Slide 1",
+            1
+          ],
+          [
+            2,
+            "Slide 2: 28 teams shared one map",
+            2
+          ],
+          [
+            2,
+            "Slide 3: How robots claim territory",
+            3
+          ],
+          [
+            2,
+            "Slide 4: Teams submitted 365 strategies and revisions",
+            4
+          ],
+          [
+            2,
+            "Slide 5",
+            5
+          ],
+          [
+            2,
+            "Slide 6: Team 012 rose from 17th to first in 100 turns",
+            6
+          ],
+          [
+            2,
+            "Slide 7: Students shared their vibe coding experiences",
+            7
+          ],
+          [
+            2,
+            "Slide 8: Which AI tools did teams use?",
+            8
+          ],
+          [
+            2,
+            "Slide 9: Honorable mentions",
+            9
+          ],
+          [
+            2,
+            "Slide 10: The top three teams",
+            10
+          ],
+          [
+            2,
+            "Slide 11",
+            11
+          ],
+          [
+            1,
+            "Student Feedback",
+            12
+          ]
+        ]
+      }
+    ],
+    "retiredSlides": {
+      "url": "https://wqtang.com/files/teaching/2026-fall-introduction-to-programming-vibe-coding-ii-slides.pdf",
+      "status": 404
+    }
+  },
+  "browserLive": {
+    "base": "https://wqtang.com/",
+    "layouts": [
+      {
+        "width": 390,
+        "colorScheme": "dark",
+        "onlyTwoRecapLinks": true,
+        "teacherDepartmentAndResourcesOneParagraph": true,
+        "threeMiddleDotsInMarkup": true,
+        "matchingStudentEvaluationTypography": true,
+        "sessionLabelsAndIncludedFeedbackTooltip": true,
+        "newTabAttributes": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": true,
+        "scriptErrors": []
+      },
+      {
+        "width": 1440,
+        "colorScheme": "light",
+        "onlyTwoRecapLinks": true,
+        "teacherDepartmentAndResourcesOneParagraph": true,
+        "threeMiddleDotsInMarkup": true,
+        "matchingStudentEvaluationTypography": true,
+        "sessionLabelsAndIncludedFeedbackTooltip": true,
+        "newTabAttributes": true,
+        "noLeadingSeparators": true,
+        "noOverflow": true,
+        "realPdfPopupsAndHashes": true,
+        "scriptErrors": []
+      }
+    ],
+    "reversibleResizeWidths": [
+      320,
+      390,
+      768,
+      1440,
+      768,
+      390,
+      320
+    ],
+    "noJavaScriptRecapNewTab": true,
+    "noJavaScriptOnlyTwoRecapLinks": true,
+    "noJavaScriptClick": "Native forced click after visible bounds check bypasses Playwright no-JS animation stability wait."
+  },
+  "privateGitHubArchiveVerified": [
+    {
+      "path": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_I_EN.pdf",
+      "githubBlob": "c63be96dbf0898e160db1d31e6ee2ed36d8ffa1b",
+      "sha256": "3c0de18f8c33b83822aa2fe5140f1ce37a645cd2e903f426f64ee007e9eef7f6",
+      "bytes": 2032014,
+      "verified": true
+    },
+    {
+      "path": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_with_Feedback_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_I_ZH_EN.pdf",
+      "githubBlob": "469d4a65862466d83a78cd1e5fdf823c7d2e7181",
+      "sha256": "fcb71bf841f7ee35d8653500295700cce1c4d4c9103c6d55cace1ba0758c7271",
+      "bytes": 2101155,
+      "verified": true
+    },
+    {
+      "path": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Archive/2026-12-18_Before_Recap_Update/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_I_EN.pdf",
+      "githubBlob": "30e8e4a87ec1dfc977174a8e327f58e70fadceba",
+      "sha256": "51dc3e3c34fdbb1c445046b5512da2faed8334def50edb1bc314f6ba304638b2",
+      "bytes": 1753822,
+      "verified": true
+    },
+    {
+      "path": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_EN.pdf",
+      "githubBlob": "326735db690e7af7303c3bee2c767854cc1d35e6",
+      "sha256": "f214929ff52e000ed264996855fe0571a5e2c7a8e566ef91683287fd13955e0e",
+      "bytes": 3105381,
+      "verified": true
+    },
+    {
+      "path": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Recap_with_Feedback_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_ZH_EN.pdf",
+      "githubBlob": "38887e9e630ce6149630619ed9f9f15bc9dc03fb",
+      "sha256": "dc6121b59ff1a89a100c37de07bdf048ea692d26fc66a8d621dbfa8118b757bb",
+      "bytes": 3164038,
+      "verified": true
+    },
+    {
+      "path": "Teaching/2026_Fall_NTHU_Introduction_to_Programming/Archive/2026-12-18_Before_Recap_Update/Recap_2026_Fall_NTHU_Introduction_to_Programming_Vibe_Coding_II_EN.pdf",
+      "githubBlob": "2f60b26aec0e34e46eb36ed9d6f54f663e8ad305",
+      "sha256": "0156c32b79791fb2b743ec1ad19cd2cb7d71268e2dc258b0da1b4c7b6864ba02",
+      "bytes": 3094147,
+      "verified": true
+    }
+  ],
+  "removedVerifiedRootDuplicates": [
+    "Vibe_Coding_I_Recap.pdf",
+    "Vibe_Coding_II_Recap.pdf"
   ]
 }
